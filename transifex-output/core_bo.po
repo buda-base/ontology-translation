@@ -3239,6 +3239,7 @@ msgstr "ལེགས་བཅོས་ཐེངས་གསུམ་པའི་
 #. see also: http://purl.bdrc.io/ontology/core/LineageHolder
 msgid "bdo:lineageDownFrom::adm:userTooltip"
 msgstr ""
+"བརྒྱུད་རིམ་མར་འབབ་ཞེས་པས་བརྒྱུད་པ་གཞན་ཞིག་ལ་ཁུངས་བཅོལ་ནས་བརྒྱུད་པ་འཛིན་པ་རྣམས་ཀྱི་གོ་རིམ་མཚོན་པར་བྱེད།"
 
 #. Places are geographic entities such as: monasteries, villages, counties,
 #. rivers, caves and so on
