@@ -3387,6 +3387,7 @@ msgstr "མི་སྣ་འདིའི་ཐུགས་ཀྱི་སྤྲ
 #. used to reference the number associated with the work in the series
 msgid "bdo:serialHasMember::adm:userTooltip"
 msgstr ""
+"དཀར་ཆག་དང་འབྲེལ་ཡོད་ཨང་གྲངས་པོད་ཕྲེང་ནང་ཡོད་པ་དེ་ལུང་འདྲེན་བེད་སྤྱོད་བྱེད།"
 
 #. In some cases volumes of a :Work are given names. For example, in Tibetan a
 #. three volume work might have volumes named O, a, huM or a 10 volume work
