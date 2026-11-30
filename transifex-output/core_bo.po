@@ -3340,6 +3340,7 @@ msgstr ""
 #. Reverses 'firstname lastname' to 'lastname, firstname'
 msgid "bdo:PersonReversal::adm:userTooltip"
 msgstr ""
+"མིང་དང་པོ། རུས་མིང་ཞེས་པ་དེ། རུས་མིང་། མིང་དང་པོ་ཞེས་པར་གོ་རིམ་ལྡོག་པར་བྱེད།"
 
 #. Indicates a sister-in-law of the person
 msgid "bdo:hasSisterInLaw::adm:userTooltip"
