@@ -3289,6 +3289,7 @@ msgstr ""
 #. An indication of correspondence with a page of a physical/image page.
 msgid "bdo:EtextPage::adm:userTooltip"
 msgstr ""
+"དངོས་པོའི་ཤོག་ངོས་སམ་པར་རིས་ཤོག་ངོས་ཤིག་དང་མཐུན་སྦྱོར་ཡོད་པའི་བརྡ་མཚོན།"
 
 #. Asserts that the subject instance has a particular title.
 #. see also: http://purl.bdrc.io/ontology/core/Title
