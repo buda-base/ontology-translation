@@ -3335,6 +3335,7 @@ msgstr "མི་སྣ་དེའི་ཨ་ཞང་།"
 #. Indicates the material applied on a work (ink, golden leaf, etc.)
 msgid "bdo:appliedMaterial::adm:userTooltip"
 msgstr ""
+"བརྩམས་ཆོས་ཞིག་གི་སྟེང་དུ་བེད་སྤྱོད་བྱས་པའི་རྒྱུ་ཆ་(སྣག་ཚ་དང་གསེར་ཤོག་སོགས)མཚོན་པར་བྱེད།"
 
 #. Reverses 'firstname lastname' to 'lastname, firstname'
 msgid "bdo:PersonReversal::adm:userTooltip"
