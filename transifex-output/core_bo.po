@@ -3366,7 +3366,7 @@ msgstr "ཐ་མའི་ཡིག་ཕྲེང་།"
 
 #. The ending line on the ending page that is referenced
 msgid "bdo:contentLocationEndLine::adm:userTooltip"
-msgstr ""
+msgstr "ཤོག་ངོས་མཐའ་མའི་སྟེང་གི་ཡིག་ཕྲེང་མཐའ་མ་དེ་ལུང་འདྲེན་བྱས་པ།"
 
 #. position of the eText in the volume that contains it
 msgid "bdo:eTextVolumeIndex::adm:userTooltip"
