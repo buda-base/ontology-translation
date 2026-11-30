@@ -3273,6 +3273,7 @@ msgstr ""
 #. A general note contains non-specific information about some resource
 msgid "bdo:GeneralNote::adm:userTooltip"
 msgstr ""
+"ཟིན་བྲིས་སྤྱིར་བཏང་གི་ནང་དུ་ཐོན་ཁུངས་གང་ཞིག་གི་སྐོར་ལ་དམིགས་བསལ་མ་ཡིན་པའི་གནས་ཚུལ་འདུས་ཡོད།"
 
 #. The number of digitized metadata pages added by TBRC (now BDRC). Originally
 #. this was 2 pages and more recently condensed to a single non-blank page
