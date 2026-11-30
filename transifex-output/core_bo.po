@@ -3308,7 +3308,7 @@ msgstr "མི་སྣ་དེར་རབ་བྱུང་སྒྲུབ་
 #. Who did this "LineageHolder receive the :Lineage from?
 #. see also: http://purl.bdrc.io/ontology/core/LineageReceived
 msgid "bdo:lineageFrom::adm:userTooltip"
-msgstr ""
+msgstr "མན་ངག་གི་རྒྱུད་འཛིན་དེ་སུའི་དྲུང་ནས་ཞུས་པ་ཡིན།"
 
 #. Indicates a grandson of the person
 msgid "bdo:hasGrandson::adm:userTooltip"
