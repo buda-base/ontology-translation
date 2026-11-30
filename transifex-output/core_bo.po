@@ -3268,6 +3268,7 @@ msgstr "ཞེང་ཚད།"
 #. width of the physical item, of this :Work, that is held or scanned in cm
 msgid "bdo:dimWidth::adm:userTooltip"
 msgstr ""
+"ཉར་ཚགས་བྱས་པའམ་བཤེར་འབེབས་བྱས་པའི་བརྩམས་ཆོས་འདིའི་དངོས་ཡོད་དཔེ་ཆའི་ཞེང་ཚད་སན་ཊི་མི་ཊར་གྱི་ཚད་གཞི།"
 
 #. A general note contains non-specific information about some resource
 msgid "bdo:GeneralNote::adm:userTooltip"
