@@ -3408,6 +3408,7 @@ msgstr "ས་གནས་དང་འབྲེལ་བའི་སྐོར་
 #. Organization
 msgid "bdo:PersonCorporateName::adm:userTooltip"
 msgstr ""
+"སྒྲིག་འཛུགས་ཤིག་གི་ནང་དུ་གང་ཟག་ཅིག་གི་གོ་གནས་ལ་བརྟེན་ནས་ཡོངས་སུ་གྲགས་པའི་མཚན།"
 
 #. A description of the physical appearance of a Volume of the Item.
 msgid "bdo:volumePhysicalDescription::adm:userTooltip"
