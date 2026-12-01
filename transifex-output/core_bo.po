@@ -3431,6 +3431,8 @@ msgstr "མི་སྣ་ཞིག་གི་སྐྱེས་ཁུངས།
 #. kinship relations, birth and death events, and so on
 msgid "bdo:Person::adm:userTooltip"
 msgstr ""
+"གང་ཟག་གི་ལྟོས་སས་མཚན་དང་གོ་གནས། གཉེན་ཚན་གྱི་འབྲེལ་བ། "
+"འཁྲུངས་འདས་ཀྱི་མཛད་པ་སོགས་རྣམ་ཐར་གྱི་གཞི་གྲངས་རྣམས་རྗེས་འདེད་བྱེད།"
 
 #. If the subject work is part of another work, then this reflects the type of
 #. part: chapter, section, text, etc.
