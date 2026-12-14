@@ -3889,7 +3889,7 @@ msgstr "མི་སྣ་དེའི་ཚ་མོ།"
 
 #. The referenced Topic is interpreted as a "genre".
 msgid "bdo:workGenre::adm:userTooltip"
-msgstr ""
+msgstr "ལུང་འདྲེན་བྱས་པའི་བརྗོད་བྱ་དེ་\"རྩོམ་རིགས་ཀྱི་སྡེ་ཚན་\" ཞིག་ཏུ་གོ།"
 
 #. Indicates a daughter of the person
 msgid "bdo:hasDaughter::adm:userTooltip"
