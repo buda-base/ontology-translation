@@ -3684,6 +3684,8 @@ msgstr "མི་སྣ་དེའི་གཅུང་པོ།"
 #. This label is a (spelling) correction and conversion from the FEMC catalogs
 msgid "bdo:femcConversionOf::adm:userTooltip"
 msgstr ""
+"མིང་བྱང་འདི་ནི་ FEMC "
+"དཀར་ཆག་ཁག་ནས་(དག་ཆ་)བཅོས་སྒྲིག་དང་བསྒྱུར་བཅོས་བྱས་པ་ཞིག་ཡིན།"
 
 #. This Person is a general incarnation of the target Person
 msgid "bdo:incarnationGeneral::adm:userTooltip"
