@@ -3719,6 +3719,8 @@ msgstr ""
 #. An expression of a work, for instance a particular published form.
 msgid "bdo:Instance::adm:userTooltip"
 msgstr ""
+"བརྩམས་ཆོས་ཤིག་གི་མཚོན་ཚུལ་ཏེ། "
+"དཔེར་ན་པར་སྐྲུན་བྱས་པའི་རྣམ་པ་བྱེ་བྲག་པ་ཞིག་ལྟ་བུ།"
 
 #. Indicates a mother-in-law of the person
 msgid "bdo:hasMotherInLaw::adm:userTooltip"
