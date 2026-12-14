@@ -3558,7 +3558,7 @@ msgstr "དཔེ་རྒྱུན་དང་སྐད་ཡིག་གཅི
 #. The :lineageRef identifies an alternative version of the current Lineage
 #. see also: http://purl.bdrc.io/ontology/core/Lineage
 msgid "bdo:lineageRef::adm:userTooltip"
-msgstr ""
+msgstr ":lineageRef ཡིས་ད་ལྟའི་བརྒྱུད་པ་འདིའི་འགྱུར་བ་གཞན་ཞིག་ངོས་འཛིན་བྱེད།"
 
 #. The reference to the :ItemEtext indicates the item that contains the volume
 #. that this Etext is contained in
