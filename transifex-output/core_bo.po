@@ -3458,7 +3458,7 @@ msgstr "​ད​ངོས་པའི་དཔེ་​གཞི་འདི་
 
 #. This is the year offset for an Era in terms of the Common Era.
 msgid "bdo:yearOffset::adm:userTooltip"
-msgstr ""
+msgstr "འདི་ནི་སྤྱི་ལོའི་དབང་དུ་བྱས་པའི་དུས་རབས་ཞིག་གི་ལོ་གྲངས་ཧེ་བག་ཡིན།"
 
 #. Refers to a Work authored by the LineageHolder about the Lineage.
 #. see also: http://purl.bdrc.io/ontology/core/LineageHolder
