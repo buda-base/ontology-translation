@@ -3713,7 +3713,7 @@ msgstr "མི་སྣ་དེའི་ཡོངས་གྲགས་ཀྱི
 #. Lineages
 msgid "bdo:Event::adm:userTooltip"
 msgstr ""
-"བྱ་གཞག་གི་རིགས་སྣ་ཚོགས་ཀྱི་སྡེ་ཚན་དུ། གང་ཟག་དང་། ས་གནས། བརྩམས་ཆོས། "
+"བྱ་གཞག་གི་རིགས་སྣ་ཚོགས་ཀྱི་སྡེ་ཚན། གང་ཟག་དང་། ས་གནས། བརྩམས་ཆོས། "
 "ཆོས་བརྒྱུད་པ་བཅས།"
 
 #. An expression of a work, for instance a particular published form.
