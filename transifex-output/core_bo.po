@@ -3536,6 +3536,8 @@ msgstr "པར་རིས།"
 #. color plates and so on.
 msgid "bdo:illustrations::adm:userTooltip"
 msgstr ""
+"རི་མོ་དང་། སྐུ་པར། "
+"ཚོན་ལྡན་པར་རིས་སོགས་ཡོད་མེད་འགྲེལ་བརྗོད་བྱེད་པའི་ཡིག་ཕྲེང་ཞིག་མཁོ་སྤྲོད་བྱེད།"
 
 #. The Title of a Person occupying a given office
 msgid "bdo:PersonOfficeTitle::adm:userTooltip"
