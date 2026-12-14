@@ -3693,7 +3693,7 @@ msgstr "མི་སྣ་དེའི་སྤྲུལ་སྐུ།"
 
 #. Indicates a Person this Person was a student of.
 msgid "bdo:personStudentOf::adm:userTooltip"
-msgstr ""
+msgstr "གང་ཟག་འདི་ཉིད་གང་ཟག་གང་ཞིག་གི་སློབ་མ་ཡིན་པ་མཚོན་པར་བྱེད།"
 
 #. A lineage holder is a Person that is considered to be an authoritative
 #. conveyer of a transmission lineage
