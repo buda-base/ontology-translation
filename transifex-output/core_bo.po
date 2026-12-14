@@ -3795,6 +3795,7 @@ msgstr "ཚོགས་སྡེ་དེའི་ཚོགས་མི་ཡི
 #. label
 msgid "bdo:abbreviationOf::adm:userTooltip"
 msgstr ""
+"མིང་བྱང་འདི་ནི་བྱ་ཡུལ་གྱི་མིང་བྱང་བསྡུས་པའམ་མིང་བསྡུས་ཀྱི་རྣམ་པ་ཞིག་ཡིན་པ་སྟོན།"
 
 #. A member of an organization by marriage
 msgid "bdo:CorporationMemberByMarriage::adm:userTooltip"
