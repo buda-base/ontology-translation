@@ -3781,6 +3781,7 @@ msgstr "མི་སྣ་དེའི་ཚ་བོ་འམ་ཚ་མོ།
 #. This Item represents an occurrence of the referenced PhysicalInstance
 msgid "bdo:itemForInstance::adm:userTooltip"
 msgstr ""
+"ཆོས་ཚན་འདིས་ལུང་འདྲེན་བྱས་པའི་དངོས་པོའི་དཔེ་གཞི་དེའི་དཔེ་དངོས་ཤིག་མཚོན་པར་བྱེད།"
 
 #. note indicating the provenance of an information
 msgid "bdo:ProvenanceNote::adm:userTooltip"
