@@ -3454,7 +3454,7 @@ msgstr ""
 
 #. This physical instance has an associated Item.
 msgid "bdo:instanceHasItem::adm:userTooltip"
-msgstr ""
+msgstr "​ད​ངོས་པའི་དཔེ་​གཞི་འདི་ལ་འབྲེལ་ཡོད་ཀྱི་​ཆོས་ཚན་ཤིག་ཡོད།"
 
 #. This is the year offset for an Era in terms of the Common Era.
 msgid "bdo:yearOffset::adm:userTooltip"
