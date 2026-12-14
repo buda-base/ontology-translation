@@ -3767,6 +3767,7 @@ msgstr "མཆན་གྱི་ནང་དོན་དེའི་འབྱུ
 #. References an Instance that this Instance is a derivative of.
 msgid "bdo:instanceDerivativeOf::adm:userTooltip"
 msgstr ""
+"དཔེ་གཞི་འདི་ཉིད་དཔེ་གཞི་གང་ཞིག་ལས་བྱུང་བའམ་འཕྲོས་པའི་དཔེ་ཚན་དེ་ལུང་འདྲེན་བྱེད།"
 
 #. A searchable etext volume versus a physical or digitized pzges images.
 msgid "bdo:VolumeEtextAsset::adm:userTooltip"
