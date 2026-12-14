@@ -3628,7 +3628,7 @@ msgstr "མི་སྣ་དེའི་སྤོ་བོ་འམ་རྨོ
 
 #. An event describing the request for a work
 msgid "bdo:RequestedEvent::adm:userTooltip"
-msgstr ""
+msgstr "བརྩམས་ཆོས་ཤིག་གི་རེ་ཞུས་མཛད་རིམ་ཞིག་འགྲེལ་བརྗོད་བྱེད་པ།"
 
 #. Title that is explanatory. Typically following the main Title Page Title or
 #. Cover Title
