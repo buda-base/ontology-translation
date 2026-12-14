@@ -3651,6 +3651,9 @@ msgstr "མི་དེའི་སྙིད་པོ་ཡིན་པ་སྟ
 #. and monastic institutions
 msgid "bdo:Corporation::adm:userTooltip"
 msgstr ""
+"ཚོགས་སྡེ་ཡིས་སྤྱི་ཚོགས་ཀྱི་སྒྲིག་འཛུགས་གལ་ཆེན་རྣམས་ངེས་ཚིག་འཇོག་པར་བྱེད། "
+"དཔེར་ན་བོད་ནང་(༡)ས་ཞིང་བདག་དབང་ཡོད་པ་དང་(༢)ཚོགས་མི་ཡོད་པའི་སྡེ་ཁག་རྣམས་ཡིན་ཞིང་།"
+" དཔེ་མཚོན་དུ་ཁྱིམ་རྒྱུད་དང་དགོན་སྡེ་ཁག་ཚུད་ཡོད།"
 
 #. The Event of a Person discovering a terma
 msgid "bdo:PersonGterMaDiscovery::adm:userTooltip"
