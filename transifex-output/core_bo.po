@@ -3699,6 +3699,7 @@ msgstr "གང་ཟག་འདི་ཉིད་གང་ཟག་གང་ཞ
 #. conveyer of a transmission lineage
 msgid "bdo:LineageHolder::adm:userTooltip"
 msgstr ""
+"བརྒྱུད་འཛིན་པ་ནི་བརྒྱུད་པ་སྤེལ་བའི་ཚད་ལྡན་གྱི་བརྒྱུད་པ་འཛིན་མཁན་དུ་བརྩི་བའི་གང་ཟག་ཅིག་ཡིན།"
 
 #. A name bestowed on Person upon receiving certain empowerments
 msgid "bdo:PersonSecretInitiatoryName::adm:userTooltip"
