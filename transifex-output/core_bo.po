@@ -3745,6 +3745,8 @@ msgstr "ཤོག་ངོས་ཐ་མ།"
 #. other statements for this :ContentLocation
 msgid "bdo:contentLocationEndPage::adm:userTooltip"
 msgstr ""
+":ContentLocation "
+"འདིའི་བརྗོད་པ་གཞན་དག་གིས་བསྟན་པའི་བརྩམས་ཆོས་དེའི་པར་རིས་སྡེ་ཚན་ནང་གི་མཇུག་གི་པར་རིས་ཨང་གྲངས།"
 
 #. Where and by whom the Work was scanned (or requested to be scanned)
 msgid "bdo:scanInfo::rdfs:label"
