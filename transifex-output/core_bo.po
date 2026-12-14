@@ -3818,6 +3818,8 @@ msgstr "རབ་བྱུང་གི་སྡོམ་པ་ཐོབ་རྗ
 #. this sa-iast label is an interpretation of a phonetic label
 msgid "bdo:interpretationOf::adm:userTooltip"
 msgstr ""
+"མིང་བྱང་འདི་ནི་བྱ་ཡུལ་གྱི་མིང་བྱང་ཀྱི་འགྲེལ་བཤད་ཅིག་ཡིན་པ་སྟོན། དཔེར་ན། sa-"
+"iast མིང་བྱང་འདི་ནི་སྒྲ་གདངས་ཀྱི་མིང་བྱང་ཤིག་གི་འགྲེལ་བཤད་ཡིན་པ་ལྟ་བུ།"
 
 #. An accepted variant writing of a name
 msgid "bdo:PersonVariantOrthography::adm:userTooltip"
