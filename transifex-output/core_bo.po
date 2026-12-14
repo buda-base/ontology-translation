@@ -3772,6 +3772,7 @@ msgstr ""
 #. A searchable etext volume versus a physical or digitized pzges images.
 msgid "bdo:VolumeEtextAsset::adm:userTooltip"
 msgstr ""
+"དངོས་ཡོད་ཤོག་ངོས་སམ་གྲངས་འཛིན་པར་རིས་དང་མི་འདྲ་བར་འཚོལ་ཞིབ་ཐུབ་པའི་གློག་རྡུལ་ཡིག་ཆའི་པོད་ཅིག"
 
 #. Indicates a grandchild of the person
 msgid "bdo:hasGrandChild::adm:userTooltip"
