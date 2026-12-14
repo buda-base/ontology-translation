@@ -3470,6 +3470,7 @@ msgstr ""
 #. object Persons.
 msgid "bdo:kinWith::adm:userTooltip"
 msgstr ""
+"བྱེད་པ་པོ་དང་ཡུལ་གྱི་གང་ཟག་གཉིས་དབར་གྱི་གཉེན་ཚན་གྱི་འབྲེལ་བ་ཞིག་མཚོན་པར་བྱེད་པའི་རྩ་བའི་ཁྱད་ཆོས།"
 
 #. An event associated with the transmission of a lineage, such as
 #. giving/receiving an empowerment or oral transmission, and so on
