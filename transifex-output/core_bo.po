@@ -3789,7 +3789,7 @@ msgstr "གནས་ཚུལ་གྱི་འབྱུང་ཁུངས་ད
 
 #. Indicates an Entity that is a member of the corporation
 msgid "bdo:corporationHasMember::adm:userTooltip"
-msgstr ""
+msgstr "ཚོགས་སྡེ་དེའི་ཚོགས་མི་ཡིན་པའི་ངོ་བོ་ཞིག་མཚོན་པར་བྱེད།"
 
 #. indicates that this label is a shortened. abbreviated form of the object
 #. label
