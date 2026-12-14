@@ -3897,7 +3897,7 @@ msgstr "བུ་མོ།"
 
 #. Refers to an :Etext that is contained in a particular :VolumeEtextAsset
 msgid "bdo:eTextResource::adm:userTooltip"
-msgstr ""
+msgstr ":VolumeEtextAsset བྱེ་བྲག་པ་ཞིག་གི་ནང་དུ་ཚུད་པའི་:Etext ཞིག་ལ་ཟེར།"
 
 #. This Person is a Qualities incarnation of the target Person
 msgid "bdo:incarnationQualities::adm:userTooltip"
