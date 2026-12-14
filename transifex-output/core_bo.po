@@ -3603,6 +3603,8 @@ msgstr "བརྗོད་བྱ་འདི་ནི་ལུང་འདྲེ
 #. to another in the same language, e.g., Khmer
 msgid "bdo:conversionOf::adm:userTooltip"
 msgstr ""
+"མིང་བྱང་འདི་ནི་སྐད་ཡིག་གཅིག་གི་ནང་ཡིག་སྲོལ་གཅིག་ནས་གཞན་ཞིག་ཏུ་བསྒྱུར་བའི་ཡུལ་གྱི་མིང་བྱང་ཞིག་ཡིན།"
+" དཔེར་ན་ཁེ་མེར་སྐད་ཡིག་ལྟ་བུ།"
 
 #. height or thickness of the physical item of a :Work in cm
 msgid "bdo:dimHeight::rdfs:label"
