@@ -3734,7 +3734,7 @@ msgstr ""
 
 #. an otherwise unspecified type of person title
 msgid "bdo:PersonTitle::adm:userTooltip"
-msgstr ""
+msgstr "གཞན་དུ་དམིགས་བསལ་གསལ་བཀོད་མེད་པའི་གང་ཟག་གི་མཚན་གནས་ཀྱི་རིགས་ཤིག"
 
 #. The ending image number in the image group of the Work indicated by the
 #. other statements for this :ContentLocation
