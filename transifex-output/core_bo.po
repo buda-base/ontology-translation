@@ -3443,6 +3443,8 @@ msgstr "ནང་གསེས་རིགས།"
 #. part: chapter, section, text, etc.
 msgid "bdo:partType::adm:userTooltip"
 msgstr ""
+"གལ་ཏེ་བརྗོད་བྱའི་བརྩམ​ས་ཆོས་དེ་བརྩམ​ས་ཆོས་གཞན་ཞིག་གི་ཆ་ཤས་ཡིན་ན། "
+"འདིས་ཆ་ཤས་ཀྱི་རིགས་ལེའུ་དང་། ​སྡེ་ཚན། ​ཆོས་ཚན་སོགས་གང་ཡིན་མཚོན་པར་བྱེད།"
 
 #. Associates a Work with an Agent and a Creator Role that participated in the
 #. creation of the Work
