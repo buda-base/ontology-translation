@@ -3639,6 +3639,8 @@ msgstr "གཤམ་ཡིག"
 #. Cover Title
 msgid "bdo:Subtitle::adm:userTooltip"
 msgstr ""
+"འགྲེལ་བཤད་ལྡན་པའི་མཚན་བྱང་། "
+"སྤྱིར་བཏང་མཚན་བྱང་ཤོག་ངོས་ཀྱི་མཚན་བྱང་གཙོ་བོའམ་རྒྱབ་ཤའི་མཚན་བྱང་གི་རྗེས་སུ་འབྲང་པ་ཡིན།"
 
 #. Indicates a brother-in-law of the person
 msgid "bdo:hasBrotherInLaw::adm:userTooltip"
