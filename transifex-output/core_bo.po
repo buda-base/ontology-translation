@@ -3838,6 +3838,7 @@ msgstr "པར་སྐྲུན་གསལ་བཤད།"
 #. edition.
 msgid "bdo:editionStatement::adm:userTooltip"
 msgstr ""
+"པར་གཞིའི་གསལ་བཤད་ཀྱིས་དཔེ་མཚོན་འདི་པར་གཞི་ཞིག་ཡིན་པའི་ཆ་ནས་གནས་ཚུལ་མཚོན་པར་བྱེད།"
 
 #. The event of authoring a work
 msgid "bdo:AuthoredEvent::adm:userTooltip"
