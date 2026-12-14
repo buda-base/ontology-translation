@@ -3490,7 +3490,7 @@ msgstr "བརྩམས་ཆོས་རང་གི་མཚན་བྱང་
 
 #. A member of an organization based on some attributes of the
 msgid "bdo:CorporationMember::adm:userTooltip"
-msgstr ""
+msgstr "ཁྱད་ཆོས་འགའ་ཞིག་ལ་གཞི་བཅོལ་བའི་སྒྲིག་འཛུགས་ཤིག་གི་ཚོགས་མི།"
 
 #. Indicates an incarnation of this Person.
 msgid "bdo:hasIncarnationGeneral::adm:userTooltip"
