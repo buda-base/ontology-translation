@@ -3513,6 +3513,8 @@ msgstr "མི་སྣ་གང་རུང་ཞིག་ལས་གནས་
 #. the Common Era
 msgid "bdo:notAfter::adm:userTooltip"
 msgstr ""
+"བྱུང་བ་དེ་བཀོད་པའི་ལོ་དང་ཟླ་ཚེས་ཀྱི་རྗེས་སུ་བྱུང་མེད་པར་ངེས་པ་མཚོན་ཞིང་། "
+"དམིགས་བསལ་གསལ་བཤད་མེད་ཚེ་ལོ་དང་ཟླ་ཚེས་དེ་སྤྱི་ལོའི་ལུགས་སུ་བརྩི་བ་ཡིན།"
 
 #. refers to a volume description of a digital asset, scanned or etext; or a
 #. physical volume.
