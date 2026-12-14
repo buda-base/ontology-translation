@@ -3597,7 +3597,7 @@ msgstr "མི་སྣ་དེའི་ཡོངས་གྲགས་གྱི
 
 #. The subject is a volume of the referenced item.
 msgid "bdo:volumeOf::adm:userTooltip"
-msgstr ""
+msgstr "བརྗོད་བྱ་འདི་ནི་ལུང་འདྲེན་བྱས་པའི་ཆོས་ཚན་དེའི་པོད་ཅིག་ཡིན།"
 
 #. This label is a conversion of the object label from one orthographic form
 #. to another in the same language, e.g., Khmer
