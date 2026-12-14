@@ -3877,7 +3877,7 @@ msgstr ""
 
 #. Identifies a Place that this Place is located in.
 msgid "bdo:placeLocatedIn::adm:userTooltip"
-msgstr "ས་གནས་འདི་ཆགས་ཡུལ་གྱི་ས་གནས་ངོས་འཛིན་བྱེད།"
+msgstr "ས་གནས་འདི་ཆགས་ཡུལ་གྱི་ས་གནས་གཞན་ཞིག་ངོས་འཛིན་བྱེད།"
 
 #. Indicates a cousin of the person
 msgid "bdo:hasCousin::adm:userTooltip"
