@@ -3922,6 +3922,7 @@ msgstr "བཤེར་པར་སྡེ་ཚན།"
 #. Represents a scanned or otherwise digitized set of page images.
 msgid "bdo:ImageGroup::adm:userTooltip"
 msgstr ""
+"བཤེར་འབེབས་བྱས་པའམ་ཡང་ན་གཞན་གྱི་ཐོག་ནས་གྲངས་འཛིན་ཅན་དུ་བཟོས་པའི་ཤོག་ངོས་ཀྱི་པར་རིས་ཚོགས་པ་ཞིག་མཚོན།"
 
 #. A title bestowed on a Person who is recognized as a reincarnation of a
 #. distinguished Person
