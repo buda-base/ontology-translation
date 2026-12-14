@@ -3477,6 +3477,8 @@ msgstr ""
 #. see also: http://purl.bdrc.io/ontology/core/LineageHolder
 msgid "bdo:LineageEvent::adm:userTooltip"
 msgstr ""
+"དབང་བསྐུར་བ་དང་ཞུ་བ། "
+"ལུང་གནང་བ་དང་ཞུ་བ་སོགས་བརྒྱུད་པ་སྤེལ་བའི་བྱུང་བ་དང་འབྲེལ་བའི་མཛད་རིམ་ཞིག"
 
 #. A title by which is known or referenced.
 msgid "bdo:Title::rdfs:label"
