@@ -4174,6 +4174,7 @@ msgstr "པོད།"
 #. referenced in this Location
 msgid "bdo:contentLocationVolume::adm:userTooltip"
 msgstr ""
+"ཤོག་གྲངས་འདིའི་ནང་ལུང་འདྲེན་བྱས་པའི་བརྩམས་ཆོས་ཀྱི་པོད་གྲངས་སྟོན་པའི་དགེ་བའི་ཧྲིལ་གྲངས་ཤིག་ཡིན་དགོས།"
 
 #. Indicates a Person this Person was a teacher of.
 msgid "bdo:personTeacherOf::adm:userTooltip"
