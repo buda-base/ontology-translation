@@ -4081,6 +4081,8 @@ msgstr "རང་མཚན་པའི་མཚན་གཞི།"
 #. singleton instance may have reproductions
 msgid "bdo:SingletonInstance::adm:userTooltip"
 msgstr ""
+"འདྲ་བཤུས་གཅིག་ཁོ་ན་ཡོད་པའི་དཔེ་གཞི་་ཞིག་ (དཔེར་ན། "
+"བྲིས་མའམ་རི་མོའི་བརྩམས་ཆོས་སོགས་)། རྐྱང་པའི་དཔེ་གཞི་ཤིག་ལ་བསྐྱར་པར་ཡོད་སྲིད།"
 
 #. The latitude of the place, using GPS coordinates (WGS84), formatted as
 #. decimal degrees
