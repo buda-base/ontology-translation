@@ -4143,6 +4143,7 @@ msgstr ""
 #. An item comprised of digitized images of the pages of a Work
 msgid "bdo:ImageInstance::adm:userTooltip"
 msgstr ""
+"བརྩམས་ཆོས་ཤིག་གི་ཤོག་ངོས་རྣམས་ཀྱི་གྲངས་འཛིན་པར་རིས་ལས་གྲུབ་པའི་ཆོ་ཚན་ཞིག།"
 
 #. Indicates a grandmother of the person
 msgid "bdo:hasGrandmother::adm:userTooltip"
