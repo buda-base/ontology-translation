@@ -4155,6 +4155,7 @@ msgstr "མི་སྣ་དེའི་རྨོ་རྨོ།"
 #. see also: http://purl.bdrc.io/ontology/core/lineageDownFrom
 msgid "bdo:lineageDownTo::adm:userTooltip"
 msgstr ""
+"གཤམ་དང་ཕྱོགས་མཚུངས་པར་ཁྱད་ཆོས་འདིས་བརྒྱུད་པ་གཞན་ཞིག་ནས་བྱུང་བའི་བརྒྱུད་པ་འཛིན་པའི་གོ་རིམ་ཞིག་ལ་ཟེར།"
 
 #. The script (Tibetan, Devanagari, etc.)
 msgid "bdo:script::adm:userTooltip"
