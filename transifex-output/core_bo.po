@@ -4137,6 +4137,8 @@ msgstr ""
 #. the Common Era
 msgid "bdo:notBefore::adm:userTooltip"
 msgstr ""
+"གལ་ཆེའི་བྱུང་བ་དེ་བཀོད་པའི་ལོ་དང་ཟླ་ཚེས་ཀྱི་སྔོན་དུ་བྱུང་མེད་པར་ཤེས་རྟོགས་ཡོད་པ་སྟོན།"
+" དམིགས་བསལ་གསལ་བཤད་མེད་ཚེ་ལོ་དང་ཟླ་ཚེས་དེ་སྤྱི་ལོ་ལྟར་རྩིས་པ་ཡིན།"
 
 #. An item comprised of digitized images of the pages of a Work
 msgid "bdo:ImageInstance::adm:userTooltip"
