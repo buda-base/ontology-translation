@@ -3993,6 +3993,7 @@ msgstr ""
 #. rolw w.r.t. a Work
 msgid "bdo:AgentAsCreator::adm:userTooltip"
 msgstr ""
+"རྩོམ་པ་པོའི་ངོ་བོར་གནས་པའི་བྱེད་པོ་ཞིག་གིས་བརྩམས་ཆོས་ཤིག་དང་འབྲེལ་བའི་གསར་རྩོམ་གྱི་ལས་འགན་སྒྲུབ་མཁན་གྱི་བྱེད་པོ་བྱེ་བྲག་པ་ཞིག་གཏན་འབེབས་བྱེད།"
 
 #. Identifies the type of :Lineage such as empowerment, reading transmission,
 #. various sorts of instructions and so on
