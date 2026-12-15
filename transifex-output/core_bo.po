@@ -4101,6 +4101,7 @@ msgstr ""
 #. Associates a Role with eiher an Agents or an AgentInRole.
 msgid "bdo:role::adm:userTooltip"
 msgstr ""
+"བྱེད་པོའམ་ལས་འགན་འཁུར་བའི་བྱེད་པོ་གང་རུང་ཞིག་དང་ལས་འགན་ཞིག་འབྲེལ་བ་བྱེད།"
 
 #. The gender of the person
 msgid "bdo:personGender::adm:userTooltip"
