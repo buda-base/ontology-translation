@@ -4053,7 +4053,7 @@ msgstr "དཔེ་ཆའི་སྒལ་ཚིགས་སྒང་གི་
 #. Indicates a Role that is occupied by a Person associated with the
 #. PersonEvent.
 msgid "bdo:personEventRole::adm:userTooltip"
-msgstr ""
+msgstr "མི་སྣའི་བྱུང་བ་དང་འབྲེལ་བའི་མི་སྣ་ཞིག་གིས་བཟུང་བའི་ལས་འགན་སྟོན།"
 
 #. true if the instance or item is complete
 msgid "bdo:isComplete::rdfs:label"
