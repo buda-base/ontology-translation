@@ -4021,8 +4021,8 @@ msgstr "རིང་ཚད།"
 #. length of the physical item, of this :Work, that is held or scanned in cm
 msgid "bdo:dimLength::adm:userTooltip"
 msgstr ""
-"ཉར་ཚགས་སམ་བཤེར་འབེབས་བྱས་པའི་ :Work འདིའི་དཔེ་དངོས་ཀྱི་རིང་ཚད་སན་ཊི་མི་ཊར་ "
-"(cm) ནང་བཀོད་པ།"
+"ཉར་ཚགས་སམ་བཤེར་འབེབས་བྱས་པའི་བརྩམས་ཆོས་འདིའི་དཔེ་དངོས་ཀྱི་རིང་ཚད་སན་ཊི་མི་ཊར་"
+" (cm) ནང་བཀོད་པ།"
 
 #. the title as given, inline, at the beginning of the text
 msgid "bdo:IncipitTitle::rdfs:label"
@@ -4030,7 +4030,7 @@ msgstr "གཞུང་ཚིག་བཀོལ་པའི་མཚན་བྱ
 
 #. the title as given, inline, at the beginning of the text
 msgid "bdo:IncipitTitle::adm:userTooltip"
-msgstr ""
+msgstr "གཞུང་གི་དབུར་ཐད་ཀར་བཀོད་པའི་མཚན་བྱང་།"
 
 #. This Person is the next incarnation of the target Person
 msgid "bdo:incarnationYangtse::adm:userTooltip"
