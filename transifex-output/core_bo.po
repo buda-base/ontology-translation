@@ -3960,6 +3960,8 @@ msgstr "ནང་གསེས།"
 #. see also: http://purl.bdrc.io/ontology/core/partOf
 msgid "bdo:hasPart::adm:userTooltip"
 msgstr ""
+"བརྩམས་ཆོས་ཤིག་དང་དེའི་ཆ་ཤས་ཤིག་ (ཕྱོགས་བསྒྲིགས་ཤིག་དང་དེའི་ནང་གི་ཆོས་ཚན་ཞིག "
+"ཆོས་ཚན་ཞིག་དང་དེའི་ལེའུ་ཞིག་སོགས་) ཕན་ཚུན་སྦྲེལ་བར་བྱེད།"
 
 #. The Etext is the entire volume
 msgid "bdo:eTextIsVolume::adm:userTooltip"
