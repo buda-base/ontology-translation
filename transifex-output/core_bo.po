@@ -4040,6 +4040,7 @@ msgstr "མི་སྣ་འདི་ནི་མི་སྣ་རྗེས་
 #. digital or physical asset
 msgid "bdo:Item::adm:userTooltip"
 msgstr ""
+"དཔེ་ཚན་ཞིག་གིས་གྲངས་འཛིན་ནམ་དངོས་གཟུགས་ཀྱི་རྒྱུ་ཆ་ཞིག་དང་འབྲེལ་བའི་སྒྲོམ་གཞི་དང་འཛིན་སྐྱོང་གི་གཞི་གྲངས་བསྡུ་ལེན་བྱས་ཡོད།"
 
 #. title indicated on the spine of a book
 msgid "bdo:SpineTitle::rdfs:label"
