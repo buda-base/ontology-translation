@@ -4088,6 +4088,8 @@ msgstr ""
 #. decimal degrees
 msgid "bdo:placeLat::adm:userTooltip"
 msgstr ""
+"GPS གནས་ཚད་ (WGS84) བེད་སྤྱད་དེ་བཅུ་ཆའི་ཏུའུ་ (decimal degrees) "
+"ཡི་རྣམ་པར་བཀོད་པའི་ས་གནས་ཀྱི་འཕྲེད་ཐིག།"
 
 #. An identifer, typically a Tibetan letter, indicating the position of the
 #. text in a sequence of texts.
