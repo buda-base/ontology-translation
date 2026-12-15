@@ -4061,7 +4061,7 @@ msgstr "ཆ་ཚང་བ།"
 
 #. true if the instance or item is complete
 msgid "bdo:isComplete::adm:userTooltip"
-msgstr ""
+msgstr "གལ་ཏེ་དཔེ་གཞི་ཡང་ན་དཔེ་ཚན་དེ་ཆ་ཚང་བ་ཞིག་ཡིན་ན་བདེན་པ་(true)ཡིན།"
 
 #. Indicates a son of the person
 msgid "bdo:hasSon::adm:userTooltip"
