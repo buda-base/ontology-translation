@@ -4000,6 +4000,8 @@ msgstr ""
 #. see also: http://purl.bdrc.io/ontology/core/Lineage
 msgid "bdo:lineageType::adm:userTooltip"
 msgstr ""
+"དབང་དང་། ལུང་། ཁྲིད་རིམ་སྣ་ཚོགས་སོགས་ :Lineage (བརྒྱུད་པའི་) "
+"རིགས་ངོས་འཛིན་བྱེད།"
 
 #. refers to an :EtextRef that identifies an :Etext and the position of that
 #. :Etext in a containing :VolumeEtextAsset
