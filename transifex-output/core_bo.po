@@ -4234,6 +4234,7 @@ msgstr ""
 #. to exist outside of human history
 msgid "bdo:AhistoricalAgent::adm:userTooltip"
 msgstr ""
+"ལོ་རྒྱུས་རང་བཞིན་མིན་པའི་བྱེད་པོ་ཞིག་ནི་འགྲོ་བ་མིའི་ལོ་རྒྱུས་ཀྱི་ཕྱི་རོལ་ན་གནས་པར་བཤད་པའི་ལྷའམ་མི་མ་ཡིན་པའི་བྱེད་པོ་གཞན་ཞིག་ཡིན་ཆོག"
 
 #. An event of copying a work by some means such as manual enscribing,
 #. photocopying, etc.
