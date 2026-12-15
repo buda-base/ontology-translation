@@ -4095,6 +4095,8 @@ msgstr ""
 #. text in a sequence of texts.
 msgid "bdo:workSideBoxSequenceId::adm:userTooltip"
 msgstr ""
+"ངོས་འཛིན་རྟགས། "
+"སྤྱིར་བཏང་བོད་ཡིག་གི་ཡི་གེ་ཞིག་ན་བརྩམས་ཆོས་ཀྱི་གོ་རིམ་ནང་བརྩམས་ཆོས་དེའི་གནས་ས་སྟོན།"
 
 #. Associates a Role with eiher an Agents or an AgentInRole.
 msgid "bdo:role::adm:userTooltip"
