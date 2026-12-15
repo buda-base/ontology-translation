@@ -4021,6 +4021,8 @@ msgstr "རིང་ཚད།"
 #. length of the physical item, of this :Work, that is held or scanned in cm
 msgid "bdo:dimLength::adm:userTooltip"
 msgstr ""
+"ཉར་ཚགས་སམ་བཤེར་འབེབས་བྱས་པའི་ :Work འདིའི་དཔེ་དངོས་ཀྱི་རིང་ཚད་སན་ཊི་མི་ཊར་ "
+"(cm) ནང་བཀོད་པ།"
 
 #. the title as given, inline, at the beginning of the text
 msgid "bdo:IncipitTitle::rdfs:label"
