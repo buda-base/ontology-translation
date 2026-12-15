@@ -3946,6 +3946,8 @@ msgstr "མི་སྣ་དེའི་ཨ་ཕ།"
 #. see also: http://purl.bdrc.io/ontology/core/ItemPhysicalAsset
 msgid "bdo:itemShelf::adm:userTooltip"
 msgstr ""
+"ཉར་ཚགས་བྱས་པའི་དཔེ་དེབ་དེ་དཔེ་སྒྲོམ་གང་དུ་བསྒྲིགས་པ་ངོས་འཛིན་བྱེད། "
+"དཔེ་སྒྲོམ་གྱི་ཨང་རྟགས་ནི་དཔེ་མཛོད་ཁང་བྱེ་བྲག་པའི་རིགས་དབྱེའི་ལམ་ལུགས་ལ་གཞི་བཅོལ་པ་ཡིན།"
 
 #. links a work and one of its part (a collection and a text in the
 #. collection, a text and one of its chapters, etc.)
