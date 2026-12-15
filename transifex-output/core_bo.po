@@ -3935,6 +3935,7 @@ msgstr "མི་སྣ་ཁྱད་པར་ཅན་ཞིག་གིས་
 #. https://link.springer.com/article/10.1023%2FA%3A1004844115222?LI=true
 msgid "bdo:Lineage::adm:userTooltip"
 msgstr ""
+"བརྒྱུད་པའི་བརྒྱུད་རིམ་ནི་བརྒྱུད་འཛིན་པ་རྣམས་ཀྱིས་དུས་ཚོད་ཀྱི་བརྒྱུད་རིམ་ཁྲོད་བརྒྱུད་པ་སྤེལ་པ་ཞིག་ཡིན།"
 
 #. Indicates the father of the person
 msgid "bdo:hasFather::adm:userTooltip"
