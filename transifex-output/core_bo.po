@@ -4188,6 +4188,8 @@ msgstr "དེབ་ཕྲེང་ཞིག་གི་དཔེ་རྒྱུ
 #. - something the Work is about.
 msgid "bdo:workIsAbout::adm:userTooltip"
 msgstr ""
+"ལུང་འདྲེན་བྱས་པའི་དངོས་པོ་ (བརྗོད་བྱ་དང་། མི་སྣ། བརྩམས་ཆོས་སོགས་) "
+"དེ་ནི་བརྩམས་ཆོས་དེའི་བརྗོད་གཞི་སྟེ། བརྩམས་ཆོས་དེ་གང་གི་སྐོར་ཡིན་པ་དེ་ཡིན།"
 
 #. The type of Place: monastery, river, mountain pass, etc.
 msgid "bdo:placeType::adm:userTooltip"
