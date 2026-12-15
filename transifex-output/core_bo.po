@@ -4207,6 +4207,8 @@ msgstr ""
 #. agents, founding artificial places and so on
 msgid "bdo:Agent::adm:userTooltip"
 msgstr ""
+"བྱ་བ་སྒྲུབ་མཁན་གྱི་དངོས་པོ་ཞིག དཔེར་ན། གསུང་རྩོམ་རྩོམ་པ་དང་། "
+"བྱེད་པོ་གཞན་ལ་ཆོས་འཆད་པ། བཅོས་མའི་ས་གནས་གསར་འཛུགས་བྱེད་པ་སོགས་ཡིན།"
 
 #. A :seqNum may be a page number, line number or other id as appropriate to
 #. the use of the :EtextSlice or other contexts such as the sequence of eTexts
