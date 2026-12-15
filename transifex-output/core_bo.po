@@ -4215,6 +4215,9 @@ msgstr ""
 #. in a Volume and so on.
 msgid "bdo:seqNum::adm:userTooltip"
 msgstr ""
+":seqNum ཞིག་ནི་ :EtextSlice ཡི་བེད་སྤྱོད་དམ་པོད་ནང་གི་eTexts "
+"ཡི་གོ་རིམ་སོགས་སྐབས་བབ་གཞན་དག་ལ་འཚམ་པའི་ཤོག་གྲངས་སམ། ཐིག་ཕྲེང་གི་ཨང་གྲངས། "
+"ཡང་ན་ངོས་འཛིན་ཨང་རྟགས་གཞན་ཞིག་ཡིན་ཆོག"
 
 #. event type describing when a place was founded
 msgid "bdo:PlaceFounded::adm:userTooltip"
