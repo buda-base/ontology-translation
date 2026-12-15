@@ -4200,6 +4200,8 @@ msgstr "ས་ཆའི་རིགས། དཔེར་ན། དགོན་�
 #. see also: http://purl.bdrc.io/ontology/core/LineageHolder
 msgid "bdo:lineageHolder::adm:userTooltip"
 msgstr ""
+"བརྒྱུད་པ་འཛིན་མཁན་་གྱི་དམིགས་ཡུལ་ནི། "
+"བརྒྱུད་པ་དེ་བརྒྱུད་པ་འཛིན་མཁན་གྱི་གང་ཟག་ཅིག་འགྲེལ་བརྗོད་བྱེད་པའི་བརྒྱུད་པ་འཛིན་མཁན་ཞིག་ཡིན།"
 
 #. an entity that performs actions, e.g., creating works, teaching other
 #. agents, founding artificial places and so on
