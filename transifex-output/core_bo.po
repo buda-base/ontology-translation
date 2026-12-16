@@ -4709,6 +4709,8 @@ msgstr "འབར་མའི་ཡི་གེ།"
 #. see also: http://purl.bdrc.io/ontology/types/Language
 msgid "bdo:Language::adm:userTooltip"
 msgstr ""
+"སྐད་ཡིག་གི་ཨང་རྟགས་ཏེ། དཔེར་ན་བོད་སྐད་ལ་ \"bo\" འམ་ \"tib\"། རྒྱ་སྐད་ལ་ "
+"\"zh\" འམ་ \"chi\"། ལེགས་སྦྱར་སྐད་ལ་ \"sa\" སོགས་ལྟ་བུ།"
 
 #. The Gender Type records the gender of a :Person if known. If the gender is
 #. not known, then bdr:GenderNotSpecified is used.
