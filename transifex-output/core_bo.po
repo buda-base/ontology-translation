@@ -4617,7 +4617,7 @@ msgstr ""
 #. Mahasakarat, used in Southeast Asia, starting in 78 C.E.
 #. see also: http://www.worldcat.org/oclc/33047740
 msgid "bdr:EraMS::adm:userTooltip"
-msgstr " མ་ཧཱ་མ་ཧཱ་ས་ཀ་རའི་དུས་སྐབས། ལྷོ་ཤར་ཨེ་ཤི་ཡ།"
+msgstr " མ་ཧཱ་མ་ཧཱ་ས་ཀ་རའི་དུས་སྐབས། ལྷོ་ཤར་ཨེ་ཤི་ཡཱ།"
 
 #. A transliteration used to represent a language in a non-native script.
 msgid "bdo:Transliteration::adm:userTooltip"
