@@ -4996,6 +4996,8 @@ msgstr "གྲངས་འཛིན་ཡིག་ཆ་གཡར་གཏོང
 #. see also: https://controlleddigitallending.org/
 msgid "bdo:digitalLendingPossible::adm:userTooltip"
 msgstr ""
+"གྲངས་འཛིན་དཔེ་གཞི་དེ་ཚོད་འཛིན་གྲངས་འཛིན་གཡར་གཏོང་ལས་རིམ་ནང་འཇུག་ཐུབ་མིན་སྟོན།"
+" ཚིག་གཞན་ཞིག་གྱིས་བཤད་ན། དངོས་གཟུགས་ཀྱི་དཔེ་དེབ་འགྲེམས་སྤེལ་བྱེད་མིན་སྟོན།"
 
 #. An excerpt from the beginning of the text (skipping the incipit, hommage,
 #. etc.)
