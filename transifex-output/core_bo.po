@@ -4917,7 +4917,7 @@ msgstr "དངོས་རྫས་ཕྲ་རབ་སྤྱིན་ཤོག
 
 #. An instance of a SeriesMember.
 msgid "bdo:SerialInstance::rdfs:label"
-msgstr ""
+msgstr "དཔེ་ཚོགས་ཀྱི་ཁོངས་གཏོགས་དཔེ་གཞི།"
 
 #. Indicates a Tradition that the subject is associated with
 msgid "bdo:associatedTradition::rdfs:label"
