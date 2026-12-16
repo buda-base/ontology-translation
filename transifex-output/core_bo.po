@@ -4514,7 +4514,7 @@ msgstr "ཡིག་ཕྲེང་།"
 
 #. The line on the page that is referenced
 msgid "bdo:contentLocationLine::adm:userTooltip"
-msgstr ""
+msgstr "ལུང་འདྲེན་བྱས་པའི་ཤོག་ངོས་སྟེང་གི་ཡིག་ཕྲེང་།"
 
 #. This work is a translation of the reference work.
 msgid "bdo:workTranslationOf::adm:userTooltip"
