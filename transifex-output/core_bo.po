@@ -4751,7 +4751,7 @@ msgstr ""
 
 #. language of a :LangScript
 msgid "bdo:language::adm:userTooltip"
-msgstr ""
+msgstr ":LangScript ཞིག་གི་སྐད་ཡིག"
 
 #. Materials include the base material on which the printing appears and the
 #. applied material such as ink and so on
