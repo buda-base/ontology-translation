@@ -5132,6 +5132,8 @@ msgstr "བསྐྱར་སྐྲུན་གྱི་སྤུས་ཚད།
 #. from 0 to 5.
 msgid "bdo:qualityGrade::adm:userTooltip"
 msgstr ""
+"བཤེར་པར་དང་འབྲེལ་བ་ཡོད་པའི་སྤུས་ཚད་(:གྲངས་འཛིན་གྱི་དཔེ་གཞི་ཡིན་ཆོག) དེ་ ༠ "
+"ནས་ ༥ བར་གྱི་རིམ་པ་བེད་སྤྱོད་བྱས་ནས་སྟོན།"
 
 #. a person who is attributed as the original scribe of a manuscript, even
 #. though the manuscript itself is a copy of this 'original' copy. Happens in
