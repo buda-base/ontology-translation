@@ -4390,6 +4390,8 @@ msgstr "ཡོད་སའི་མཚམས་ཀྱི་གསལ་བཤད
 #. page images.
 msgid "bdo:contentLocationStatement::adm:userTooltip"
 msgstr ""
+"དེར་ཡོད་པའི་དཔེ་གཞི་ཞིག་གི་ནང་དུ་དཔེ་གཞི་འདིའི་གནས་ཡུལ་བརྗོད་པའམ། "
+"ཡང་ན་ཤོག་ངོས་པར་རིས་ཀྱི་དངོས་གཞིའི་གནས་ཡུལ་དང་བསྡུར་ན་དཔེ་དེབ་ཀྱི་ནང་ཡོད་པའི་ཤོག་གྲངས་སྒྲིག་སྟངས་བརྗོད་པ།"
 
 #. An event of some type that occurred at the subject Place around some date,
 #. involving some Persons and other entities: founding, destruction etc.
