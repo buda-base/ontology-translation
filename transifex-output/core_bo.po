@@ -4876,7 +4876,7 @@ msgstr "དངོས་པོ་དེའི་བདག་ཉར་ལོ་ར
 #. When a person's activity occured. This is a range of dates, indicated with
 #. :notBefore / :notAfter
 msgid "bdo:PersonFlourished::rdfs:label"
-msgstr ""
+msgstr "དར་རྒྱས་བྱུང་བ།"
 
 #. When a person's activity occured. This is a range of dates, indicated with
 #. :notBefore / :notAfter
