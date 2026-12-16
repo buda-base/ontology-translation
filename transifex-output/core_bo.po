@@ -4351,6 +4351,8 @@ msgstr "ནང་དོན་གནས་ཡུལ་གྱིས་ལུང་
 #. photocopy or an offset print of an original or photocopy and so on.
 msgid "bdo:instanceReproductionOf::adm:userTooltip"
 msgstr ""
+"བརྗོད་གཞིའི་དཔེ་གཞི་འདི་ནི་ལུང་འདྲེན་བྱས་པའི་དཔེ་གཞིའི་ངོ་བཤུས་ཤིག་ཡིན། "
+"དཔེར་ན་མ་ཕྱིའམ་ངོ་བཤུས་ཤིག་གི་པར་སློག་གམ་འཕྲུལ་པར་བརྒྱབ་པ་ལྟ་བུའོ།"
 
 #. The image number in the image group of the Instance indicated by the other
 #. statements for this :ContentLocation
