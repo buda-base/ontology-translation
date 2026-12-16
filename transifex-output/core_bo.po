@@ -4557,7 +4557,7 @@ msgstr "བརྩམས་ཆོས་འདི་ལག་བྲིས་སམ
 
 #. see also: http://lexvo.org/id/script/Tang
 msgid "bdr:ScriptTang::skos:prefLabel"
-msgstr ""
+msgstr "ཞི་ཞཱའི་ཡི་གེའི་བྲིས་གཟུགས།"
 
 #. A script in which a language is written. For example, DbuCan, DbuMed,
 #. Devanagari, Latin, etc.
