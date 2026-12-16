@@ -4730,6 +4730,8 @@ msgstr ""
 #. such as empowerment, pith instruction, and so on
 msgid "bdo:TibetanLineageType::adm:userTooltip"
 msgstr ""
+"བོད་ཀྱི་ཆོས་བརྒྱུད་ཀྱི་རིགས་ཀྱིས་བོད་ཀྱི་བརྒྱུད་པའི་རིགས་དབྱེ་ཟིན་ཐོར་འགོད་པ་སྟེ།"
+" དཔེར་ན། དབང་བསྐུར་དང་། གདམས་ངག་ལྟ་བུའི་བརྒྱུད་པ།"
 
 #. Subclasses record different lineage types by culture, e.g., Tibetan or
 #. Chinese
