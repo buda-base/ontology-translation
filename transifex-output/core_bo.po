@@ -4983,7 +4983,7 @@ msgstr "སྐྱོན་ཆག་ཡོད་པ།"
 
 #. true if the instance or item is damaged
 msgid "bdo:isDamaged::adm:userTooltip"
-msgstr ""
+msgstr "གལ་ཏེ་དཔེ་གཞིའམ་དངོས་པོ་དེར་སྐྱོན་ཆག་བྱུང་ཡོད་ན་བདེན་པ་ (true) ཡིན།"
 
 #. Indicates if the digital instance can be in a Controlled Digital Lending
 #. program. In other words, indicates if a physical copy circulates.
