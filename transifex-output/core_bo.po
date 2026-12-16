@@ -4363,6 +4363,8 @@ msgstr "ཤོག་ངོས།"
 #. statements for this :ContentLocation
 msgid "bdo:contentLocationPage::adm:userTooltip"
 msgstr ""
+":ContentLocation "
+"འདིའི་བརྗོད་པ་གཞན་གྱིས་བསྟན་པའི་དཔེ་གཞིའི་པར་རིས་ཚོགས་པའི་ནང་གི་པར་རིས་ཨང་གྲངས།"
 
 #. Authorship statement for the Instance.
 msgid "bdo:authorshipStatement::rdfs:label"
