@@ -4867,7 +4867,7 @@ msgstr "ཡིག་རྐྱང་དཔེ་རྒྱུན།"
 
 #. A note on the custodial history of the physical object
 msgid "bdo:custodialHistory::rdfs:label"
-msgstr ""
+msgstr "བདག་སྲུང་བྱས་པའི་ལོ་རྒྱུས།"
 
 #. A note on the custodial history of the physical object
 msgid "bdo:custodialHistory::adm:userTooltip"
