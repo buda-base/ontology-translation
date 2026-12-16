@@ -4836,7 +4836,7 @@ msgstr ""
 
 #. An excerpt from the end of the text (before the colophon)
 msgid "bdo:excerptEnd::rdfs:label"
-msgstr ""
+msgstr "ཟུར་འདོན་ (རྫོགས་མཚམས།)"
 
 #. An excerpt from the end of the text (before the colophon)
 msgid "bdo:excerptEnd::adm:userTooltip"
