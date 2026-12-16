@@ -4899,6 +4899,8 @@ msgstr "བཞུགས་གནས་དགོན་པའི་མིང་།
 #. specific to a few socio linguistic contexts, such as the Burmese one.
 msgid "bdo:PersonMonasteryName::adm:userTooltip"
 msgstr ""
+"མི་སྣ་དེའི་གདན་ས་འམ་བཞུགས་ཡུལ་དགོན་པ་དང་འབྲེལ་བའི་ཆོས་མིང་། "
+"འདི་ནི་འབར་མ་ལྟ་བུའི་སྤྱི་ཚོགས་སྐད་བརྡ་རིག་པའི་རྒྱབ་ལྗོངས་ཁག་ཅིག་ལ་དམིགས་བསལ་གྱིས་འབྲེལ་བ་ཡོད།"
 
 #. Free-text expression of the source printery for the Instance.
 msgid "bdo:sourcePrinteryStatement::rdfs:label"
