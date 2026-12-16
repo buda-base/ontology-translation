@@ -4377,7 +4377,7 @@ msgstr "དཔེ་རྒྱུན་དེའི་མཛད་པ་པོ་
 #. Essentially who did the holder receive this Lineage from
 #. see also: http://purl.bdrc.io/ontology/core/LineageReceived
 msgid "bdo:lineageReceived::adm:userTooltip"
-msgstr ""
+msgstr "དགོས་གལ་ཆེ་བ་ནི་བརྒྱུད་འཛིན་པ་འདིས་བརྒྱུད་པ་འདི་སུ་ལས་ཐོབ་པ་ཡིན་ནམ།"
 
 #. A statement of the location of this Instance in a containing Instance or of
 #. the pagination present in the text versus the formal location in terms of
