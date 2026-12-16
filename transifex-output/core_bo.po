@@ -4812,7 +4812,7 @@ msgstr ""
 #. In the case of an instance or a part, this reflects how the part is
 #. organized codicologically
 msgid "bdo:codicologicalpartType::rdfs:label"
-msgstr ""
+msgstr "དཔེ་རྙིང་​རིག་པའི་ཆ་ཤས་ཀྱི་རིགས།"
 
 #. In the case of an instance or a part, this reflects how the part is
 #. organized codicologically
