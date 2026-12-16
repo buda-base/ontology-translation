@@ -4716,6 +4716,8 @@ msgstr ""
 #. not known, then bdr:GenderNotSpecified is used.
 msgid "bdo:Gender::adm:userTooltip"
 msgstr ""
+"ཕོ་མོའི་དབྱེ་བའི་རིགས་ཀྱིས་མི་སྣ་ཞིག་གི་ཕོ་མོའི་དབྱེ་བ་ཤེས་ཚེ་ཐོ་འགོད་བྱེད། "
+"གལ་ཏེ་ཕོ་མོའི་དབྱེ་བ་མ་ཤེས་ཚེ་ bdr:GenderNotSpecified བེད་སྤྱོད་གཏོང་གི་ཡོད།"
 
 #. Place types are used to indicate a conventional characterization of a
 #. Place, e.g., monastery, cave, river, and so on
