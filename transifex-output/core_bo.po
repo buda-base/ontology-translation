@@ -4818,6 +4818,8 @@ msgstr "དཔེ་རྙིང་​རིག་པའི་ཆ་ཤས་ཀ
 #. organized codicologically
 msgid "bdo:codicologicalpartType::adm:userTooltip"
 msgstr ""
+"དཔེ་གཞིའམ་ཆ་ཤས་ཤིག་གི་སྐབས་སུ། "
+"འདིས་ཆ་ཤས་དེ་དཔེ་རྙིང་རིག་པའི་ཐོག་ནས་ཇི་ལྟར་གོ་སྒྲིག་བྱས་ཡོད་པ་མཚོན།"
 
 #. Name associated with the person's place of residence. This is specific to a
 #. few socio linguistic contexts, such as the Burmese one.
