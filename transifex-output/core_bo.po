@@ -4723,6 +4723,8 @@ msgstr ""
 #. Place, e.g., monastery, cave, river, and so on
 msgid "bdo:PlaceType::adm:userTooltip"
 msgstr ""
+"ས་གནས་ཀྱི་རིགས་རྣམས་ས་གནས་ཤིག་གི་སྲོལ་རྒྱུན་གྱི་ཁྱད་ཆོས་སྟོན་པར་བེད་སྤྱོད་གཏོང་གི་ཡོད།"
+" དཔེར་ན་དགོན་པ་དང་། བྲག་ཕུག གཙང་པོ་སོགས་ལྟ་བུ།"
 
 #. Tibetan lineage type records the Tibetan form of a transmission lineage
 #. such as empowerment, pith instruction, and so on
