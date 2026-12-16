@@ -4583,7 +4583,7 @@ msgstr ""
 #. see also: http://www.worldcat.org/oclc/33047740
 msgid "bdr:EraAS::adm:userTooltip"
 msgstr ""
-"Anchatsakarat ཕྱི་ལོའི་སྔོན་གྱི་691 ནང་ལྷོ་ཤར་ཨེ་ཞི་ཡའི་ནང་བཀོལ་སྤྱོད་བྱས།"
+"Anchatsakarat ཕྱི་ལོའི་སྔོན་གྱི་691 ནང་ལྷོ་ཤར་ཨེ་ཤི་ཡཱའི་ནང་བཀོལ་སྤྱོད་བྱས།"
 
 #. Nepal Sambat Era, used in Nepal, starting in 879 C.E.
 #. see also: http://www.wikidata.org/entity/Q1268741
