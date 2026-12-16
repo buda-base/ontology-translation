@@ -4746,6 +4746,8 @@ msgstr ""
 #. see also: http://purl.bdrc.io/ontology/types/Language
 msgid "bdo:LangScript::adm:userTooltip"
 msgstr ""
+"སྐད་ཡིག་+ཡིག་གཟུགས་ཀྱིས་ནང་དོན་དེ་བརྗོད་བྱེད་ཀྱི་སྐད་ཡིག་དང་། ཡིག་གཟུགས། "
+"སྒྲ་སྒྱུར་བཅས་ཀྱི་སྡེབ་སྒྲིག་ཐོ་འགོད་བྱེད།"
 
 #. language of a :LangScript
 msgid "bdo:language::adm:userTooltip"
