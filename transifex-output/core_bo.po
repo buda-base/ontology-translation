@@ -4882,6 +4882,9 @@ msgstr "དར་རྒྱས་བྱུང་བ།"
 #. :notBefore / :notAfter
 msgid "bdo:PersonFlourished::adm:userTooltip"
 msgstr ""
+"གང་ཟག་ཅིག་གི་མཛད་སྤྱོད་བྱུང་བའི་དུས་ཚོད། "
+"འདི་ནི་དུས་ཚོད་ཀྱི་ཁྱབ་ཚད་ཅིག་ཡིན་ཞིང་། :སྔོན་ལ་མིན་ / "
+":རྗེས་སུ་མིན་གྱིས་མཚོན་པར་བྱེད།"
 
 #. The main title of a work, the title by which it is the most often known.
 msgid "bdo:BibliographicalTitle::adm:userTooltip"
