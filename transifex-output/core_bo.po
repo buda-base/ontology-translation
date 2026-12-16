@@ -4908,7 +4908,7 @@ msgstr "པར་འདེབས་ཐོག་མ་བྱེད་སའི་
 
 #. Free-text expression of the source printery for the Instance.
 msgid "bdo:sourcePrinteryStatement::adm:userTooltip"
-msgstr ""
+msgstr "དཔེ་གཞིའི་འབྱུང་ཁུངས་པར་ཁང་གི་རང་དབང་མ་དཔེའི་བརྡ་སྟོན།"
 
 #. An :ItemMicrofilmAsset describes the physical microfilm from which the
 #. associated Instance was digitized.
