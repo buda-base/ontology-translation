@@ -3998,6 +3998,8 @@ msgstr "བརྩམས་ཆོས་ནང་གི་དཔེ་རྒྱུ
 #. the BUDAverse.
 msgid "bdo:BiblioEntity::adm:userTooltip"
 msgstr ""
+":BiblioEntity སྡེ་ཚན་གྱིས་ BUDAverse "
+"ནང་གི་\"དཔེ་དེབ་\"ཅིག་གི་འགྲེལ་བཤད་རྒྱབ་ལྗོངས་གཞི་གྲངས་ཀྱི་དཔེ་དབྱིབས་སྟོན།"
 
 #. An agent as creator establishes a given Agent performing some cretation
 #. rolw w.r.t. a Work
