@@ -4698,7 +4698,7 @@ msgstr ""
 
 #. see also: http://lexvo.org/id/iso639-3/txg
 msgid "bdr:LangTxg::skos:prefLabel"
-msgstr ""
+msgstr "ཞི་ཞཱའི་སྐད་ཡིག"
 
 msgid "bdr:LangMy::skos:prefLabel"
 msgstr "འབར་མའི་ཡི་གེ།"
