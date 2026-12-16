@@ -4530,7 +4530,7 @@ msgstr "བརྩམས་ཆོས་ཞིག་གི་ཡིག་བསྒ
 
 #. A physical instance of an (abstract) Work
 msgid "bdo:PhysicalInstance::adm:userTooltip"
-msgstr ""
+msgstr "(དངོས་མེད་ཀྱི་) བརྩམས་ཆོས་ཤིག་གི་དངོས་གཟུགས་ཀྱི་དཔེ་གཞི།"
 
 #. The number of volumes in the item
 msgid "bdo:itemVolumes::adm:userTooltip"
