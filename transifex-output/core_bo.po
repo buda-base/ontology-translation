@@ -4965,6 +4965,9 @@ msgstr "བཞུགས་གནས་དགོན་པའི་མིང་།
 #. linguistic contexts, such as the Burmese one.
 msgid "bdo:PersonMonasticPositionName::adm:userTooltip"
 msgstr ""
+"དགོན་པའི་གོ་གནས་རིམ་པའམ་ཆོས་བརྒྱུད་ཚོགས་པ་ཁག་ཏུ་མི་སྣ་ཞིག་གི་གོ་གནས་དང་འབྲེལ་བའི་ཆོས་མིང་།"
+" "
+"འདི་ནི་འབར་མ་ལྟ་བུའི་སྤྱི་ཚོགས་སྐད་བརྡ་རིག་པའི་རྒྱབ་ལྗོངས་ཁག་ཅིག་ལ་དམིགས་བསལ་གྱིས་འབྲེལ་བ་ཡོད།"
 
 #. Indicates a BiblioEntity that is a member of the Collection
 msgid "bdo:collectionMember::rdfs:label"
