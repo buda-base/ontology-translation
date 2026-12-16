@@ -4408,7 +4408,7 @@ msgstr ""
 
 #. Indicates a Corporation that is associated with the subject Event.
 msgid "bdo:personEventCorporation::adm:userTooltip"
-msgstr ""
+msgstr "བརྗོད་གཞིའི་བྱུང་རིམ་དེ་དང་འབྲེལ་བ་ཡོད་པའི་ཚོགས་པ་ཞིག་སྟོན།"
 
 #. links an etext volume to its various etexts (often 1)
 msgid "bdo:EtextRef::adm:userTooltip"
