@@ -4989,7 +4989,7 @@ msgstr "གལ་ཏེ་དཔེ་གཞིའམ་དངོས་པོ་
 #. program. In other words, indicates if a physical copy circulates.
 #. see also: https://controlleddigitallending.org/
 msgid "bdo:digitalLendingPossible::rdfs:label"
-msgstr ""
+msgstr "གྲངས་འཛིན་ཡིག་ཆ་གཡར་གཏོང་བྱེད་ཐུབ་པ།"
 
 #. Indicates if the digital instance can be in a Controlled Digital Lending
 #. program. In other words, indicates if a physical copy circulates.
