@@ -5173,7 +5173,7 @@ msgstr "ལག་བྲིས། (carved using a stylus)"
 msgid "bdr:PrintMethod_ManuscriptStylus::adm:userTooltip"
 msgstr ""
 "དཔེ་ཆ་འདི་ནི་བརྐོས་བྲིས་ལྕགས་སྨྱུག་གིས་བརྐོས་པ་ཞིག་ཡིན། "
-"(ལྷོ་ཤར་ཨེ་ཤི་ཡའི་རྒྱུད་ལ་དར་སྲོལ་ཆེ།)"
+"(ལྷོ་ཤར་ཨེ་ཤི་ཡཱའི་རྒྱུད་ལ་དར་སྲོལ་ཆེ།)"
 
 msgid "bdr:ScriptMymrRound::skos:prefLabel"
 msgstr "འབར་མའི་ཡི་གེ་ཟླུམ་པོ་མ།"
