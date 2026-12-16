@@ -5203,6 +5203,8 @@ msgstr "དཔེ་རྙིང་རིག་པའི་ཆ་ཤས་ཀྱ
 #. in the Southeast Asian context
 msgid "bdo:CodicologicalPartType::adm:userTooltip"
 msgstr ""
+"དཔེ་གཞི་ (འམ་ཆ་ཤས་) ཤིག་གི་དཔེ་རྙིང་རིག་པའི་རིགས་མཚོན་པར་བྱེད་ཅིང་། "
+"སྤྱིར་བཏང་ཤར་ལྷོ་ཨེ་ཤི་ཡཱའི་རྒྱབ་ལྗོངས་ནང་བེད་སྤྱོད་གཏོང་གི་ཡོད།"
 
 #. see also: http://lexvo.org/id/iso639-3/sin
 msgid "bdr:LangSi::skos:prefLabel"
