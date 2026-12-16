@@ -4693,6 +4693,8 @@ msgstr ""
 #. BCP47 language+script+encoding tags
 msgid "bdo:langBCP47Lang::adm:userTooltip"
 msgstr ""
+"སྐད་ཡིག་གི་ཡིག་འབྲུ་ ༢ ཅན་གྱི་ ISO ཨང་རྟགས། BCP47 "
+"སྐད་ཡིག་+ཡིག་གཟུགས་+ཨང་སྒྲིག་རྟགས་ཆ་ཚང་བཟོ་བར་བེད་སྤྱོད་བྱ་རྒྱུ།"
 
 #. see also: http://lexvo.org/id/iso639-3/txg
 msgid "bdr:LangTxg::skos:prefLabel"
