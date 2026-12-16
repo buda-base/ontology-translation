@@ -4404,6 +4404,7 @@ msgstr ""
 #. the language tag
 msgid "bdo:transliterationOf::adm:userTooltip"
 msgstr ""
+"མིང་བྱང་འདི་ནི་སྐད་ཡིག་གི་རྟགས་ནང་བསྟན་པའི་རྣམ་པ་ལྟར་བྱ་ཡུལ་གྱི་མིང་བྱང་སྒྲ་སྒྱུར་བྱས་པ་ཞིག་ཡིན།"
 
 #. Indicates a Corporation that is associated with the subject Event.
 msgid "bdo:personEventCorporation::adm:userTooltip"
