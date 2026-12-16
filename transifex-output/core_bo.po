@@ -4466,7 +4466,7 @@ msgstr "འཕྲོས་གཞི།"
 
 #. Indicates the direct parent in the hierarchy of the work content
 msgid "bdo:partOf::adm:userTooltip"
-msgstr ""
+msgstr "བརྩམས་ཆོས་ཀྱི་ནང་དོན་རིམ་པའི་ནང་གི་ཐད་ཀར་གྱི་མ་ལག་གོང་མ་དེ་སྟོན།"
 
 #. Indicates a child of the person
 msgid "bdo:hasChild::adm:userTooltip"
