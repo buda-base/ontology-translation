@@ -5197,7 +5197,7 @@ msgstr ""
 #. represents the codicological type of an instance (or part), typically used
 #. in the Southeast Asian context
 msgid "bdo:CodicologicalPartType::rdfs:label"
-msgstr ""
+msgstr "དཔེ་རྙིང་རིག་པའི་ཆ་ཤས་ཀྱི་རིགས།"
 
 #. represents the codicological type of an instance (or part), typically used
 #. in the Southeast Asian context
