@@ -4913,7 +4913,7 @@ msgstr "དཔེ་གཞིའི་འབྱུང་ཁུངས་པར་
 #. An :ItemMicrofilmAsset describes the physical microfilm from which the
 #. associated Instance was digitized.
 msgid "bdo:ItemMicrofilmAsset::rdfs:label"
-msgstr ""
+msgstr "དངོས་རྫས་ཕྲ་རབ་སྤྱིན་ཤོག་གི་རྒྱུ་དངོས།"
 
 #. An instance of a SeriesMember.
 msgid "bdo:SerialInstance::rdfs:label"
