@@ -4553,7 +4553,7 @@ msgstr ""
 
 #. Indicates that the Work was produced manually
 msgid "bdo:PrintMethod_Manuscript::adm:userTooltip"
-msgstr ""
+msgstr "བརྩམས་ཆོས་འདི་ལག་བྲིས་སམ་ལག་ལས་ཀྱི་ཐོག་ནས་བཟོས་པ་སྟོན།"
 
 #. see also: http://lexvo.org/id/script/Tang
 msgid "bdr:ScriptTang::skos:prefLabel"
