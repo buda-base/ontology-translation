@@ -4655,6 +4655,8 @@ msgstr "ནང་གསེས་རིགས།"
 #. Section and so on
 msgid "bdo:PartType::adm:userTooltip"
 msgstr ""
+"དཔེ་གཞི་དང་། བརྩམས་ཆོས། ཡང་ན་ཆོས་ཚན་ཞིག་གི་ཆ་ཤས་ཀྱི་རིགས་མཚོན་པ་སྟེ། "
+"དཔེར་ན་ལེའུ་དང་ཚན་པ་སོགས་ལྟ་བུ།"
 
 msgid "bdr:PartTypeSection::skos:prefLabel"
 msgstr "སྡེ་ཚན།"
