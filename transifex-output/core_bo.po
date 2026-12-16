@@ -4784,7 +4784,7 @@ msgstr "པར་གནས།"
 #. Loction of the publisher of the form of the Instance that has been
 #. digitized.
 msgid "bdo:publisherLocation::adm:userTooltip"
-msgstr ""
+msgstr "གྲངས་འཛིན་ཅན་དུ་བཟོས་པའི་དཔེ་གཞིའི་རྣམ་པ་དེའི་དཔེ་སྐྲུན་ཁང་གི་ས་གནས།"
 
 msgid "skos:closeMatch::rdfs:label"
 msgstr "འདྲ་ཤས་ཆེ་བ།"
