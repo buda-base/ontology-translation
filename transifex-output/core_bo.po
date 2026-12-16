@@ -4397,6 +4397,8 @@ msgstr ""
 #. involving some Persons and other entities: founding, destruction etc.
 msgid "bdo:PlaceEvent::adm:userTooltip"
 msgstr ""
+"བརྗོད་བྱའི་གནས་ཡུལ་དེར་དུས་ཚོད་ངེས་ཅན་ཞིག་གི་ཉེ་འཁོར་དུ་མི་སྣ་དང་གནས་ལུགས་གཞན་དག་འབྲེལ་ཡོད་པའི་བྱུང་རིམ་གང་རུང་ཞིག་སྟེ།"
+" དཔེར་ན། གསར་འཛུགས་དང་། འཇིག་སྟོར་ལྟ་བུའོ།།"
 
 #. This label is a transliteration of the object label in a form indicated in
 #. the language tag
