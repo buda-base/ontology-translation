@@ -5082,6 +5082,11 @@ msgstr "མ་ཕྱིའི་འདྲ་བཤུས།"
 #. the 'original' copy.
 msgid "bdo:OriginalCopyEvent::adm:userTooltip"
 msgstr ""
+"བརྩམས་ཆོས་དེ་ཐོག་མར་བཤུས་པའི་བྱུང་རིམ་ཞིག འདི་ནི་རྒྱབ་ལྗོངས་ཁག་ཅིག་ "
+"(དཔེར་ན་འབར་མ་) ནང་འབྱུང་གི་ཡོད་དེ། "
+"ང་ཚོར་ཡོད་པའི་དངོས་གཟུགས་ཀྱི་ལག་བྲིས་དེ་'མ་ཕྱི་'བཤུས་པའི་འདྲ་བཤུས་ཤིག་ཡིན་རུང་།"
+" ལག་བྲིས་དེ་དག་ལ་ཐོག་མའི་ཡིག་མཁན་ (ཞུ་དག་པ་ལྟ་བུའི་ནུས་པ་འདོན་མཁན་) "
+"ངོས་འཛིན་བྱས་པ་ཡོད་སྲིད།"
 
 #. The official title given to a person. In the Burmese context these would be
 #. given by the King, or in other rare contexts by the colonial
