@@ -4448,6 +4448,9 @@ msgstr "རུས་མིང་ངམ་ཁྱིམ་རྒྱུད་ཀྱ
 #. volume number.
 msgid "bdo:volumeNumber::adm:userTooltip"
 msgstr ""
+"ཆོས་ཚན་ནང་གི་པོད་ཀྱི་ཨང་གྲངས། RDF "
+"ནང་ཤུགས་བསྟན་གྱི་གོ་རིམ་མེད་པ་དང་པོད་ཆད་པ་ཡོད་སྲིད་པས། "
+"པོད་ཀྱི་ཨང་གྲངས་ཁ་གསལ་སྟོན་དགོས་པ་གལ་ཆེ།"
 
 #. An event describing the second revision of a work
 msgid "bdo:SecondRevisedEvent::adm:userTooltip"
