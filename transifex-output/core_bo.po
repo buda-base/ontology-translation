@@ -4254,6 +4254,7 @@ msgstr "མི་སྣ་དེའི་གཅེན་མོ་ཡིན་པ
 #. see also: https://www.abc-clio.com/ODLIS/odlis_S.aspx?#serial
 msgid "bdo:SerialWork::adm:userTooltip"
 msgstr ""
+"དུས་ཚོད་དང་བསྟུན་ནས་དཔེ་བསྐྲུན་བྱས་པའི་པོད་ཕྲེང་དང་པོད་གྲངས་ཀྱི་རིམ་པ་མཚོན་པའི་བརྩམས་ཆོས་ཤིག།"
 
 #. Indicates the base material of a work (paper, palm leaf, etc.)
 msgid "bdo:baseMaterial::adm:userTooltip"
