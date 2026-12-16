@@ -4540,6 +4540,9 @@ msgstr "པོ་ཏི་གྲངས།"
 #. in creating a :Work
 msgid "bdo:Creator::adm:userTooltip"
 msgstr ""
+"བྱེད་པ་པོའི་སྡེ་ཚན་གྱི་གང་ཟག་སྒེར་པ་རྣམས་ཀྱིས་ "
+":ཆོས་ཚན་ཞིག་གསར་རྩོམ་བྱེད་པའི་ནང་ "
+":བྱེད་པོ་རྣམས་ཀྱིས་བཟུང་བའི་ལས་འགན་སྣ་ཚོགས་འགྲེལ་བརྗོད་བྱེད།"
 
 #. Indicates the Printing Method, e.g., blockprint, manuscript, xerography,
 #. and so on
