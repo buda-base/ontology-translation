@@ -4413,6 +4413,8 @@ msgstr "བརྗོད་གཞིའི་བྱུང་རིམ་དེ་
 #. links an etext volume to its various etexts (often 1)
 msgid "bdo:EtextRef::adm:userTooltip"
 msgstr ""
+"གློག་རྡུལ་དཔེ་ཆའི་པོད་ཅིག་དེའི་གློག་རྡུལ་དཔེ་ཆ་སྣ་ཚོགས་ (མང་ཆེ་བ་ ༡) "
+"དང་སྦྲེལ་བར་བྱེད།"
 
 #. The Event of a Person occupying a Seat
 msgid "bdo:PersonOccupiesSeat::adm:userTooltip"
