@@ -4605,7 +4605,7 @@ msgstr ""
 msgid "bdr:EraCS::adm:userTooltip"
 msgstr ""
 "Cunlasakkalat ཡང་ན་ Cunlasakkarat (‘Little Era’) ཕྱི་ལོ་638 "
-"ནས་འགོ་བརྩམས་ཏེ་ལྷོ་ཤར་ཨེ་ཞི་ཡའི་ནང་བཀོལ་སྤྱོད་བྱས།"
+"ནས་འགོ་བརྩམས་ཏེ་ལྷོ་ཤར་ཨེ་ཤི་ཡཱའི་ནང་བཀོལ་སྤྱོད་བྱས།"
 
 #. Vikram Samvat Era, used in Nepal and India, starting in 56 B.C.E.
 #. see also: http://www.wikidata.org/entity/Q1370848
