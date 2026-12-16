@@ -4625,6 +4625,8 @@ msgstr "དེབ་ཀྱི་རྒྱབ་ཤ་རྒྱག་སྟངས
 #. Chinese
 msgid "bdo:Tradition::adm:userTooltip"
 msgstr ""
+"སྡེ་ཚན་འོག་མ་རྣམས་ཀྱིས་རིག་གཞུང་གི་སྒོ་ནས་སྲོལ་རྒྱུན་གྱི་རིགས་མི་འདྲ་བ་རྣམས་ཐོ་འགོད་བྱེད།"
+" དཔེར་ན་བོད་དང་རྒྱ་ནག་ལྟ་བུ།"
 
 msgid "bdr:TraditionSarvastivada::skos:prefLabel"
 msgstr "ཐམས་ཅད་ཡོད་པར་སྨྲ་བ།"
