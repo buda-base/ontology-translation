@@ -4290,6 +4290,7 @@ msgstr ""
 #. see also: http://purl.bdrc.io/ontology/core/Lineage
 msgid "bdo:lineageObject::adm:userTooltip"
 msgstr ""
+"འདི་ནི་བརྒྱུད་པའི་ནང་དུ་གང་ཞིག་སྤོ་བར་བྱེད་པ་དེ་ལ་ལུང་འདྲེན་བྱས་པ་ཞིག་ཡིན།"
 
 #. A transcription of the colophon of the Instance.
 msgid "bdo:colophon::rdfs:label"
