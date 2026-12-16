@@ -4345,7 +4345,7 @@ msgstr "དཔེ་རྒྱུན།"
 
 #. Indicates the Instance that the ContentLocation refers to.
 msgid "bdo:contentLocationInstance::adm:userTooltip"
-msgstr ""
+msgstr "ནང་དོན་གནས་ཡུལ་གྱིས་ལུང་འདྲེན་བྱེད་པའི་དཔེ་གཞི་དེ་སྟོན།"
 
 #. The subject instance is a reproduction of the referenced instance such as a
 #. photocopy or an offset print of an original or photocopy and so on.
