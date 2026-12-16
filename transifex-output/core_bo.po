@@ -4871,7 +4871,7 @@ msgstr "བདག་ཉར་ལོ་རྒྱུས།"
 
 #. A note on the custodial history of the physical object
 msgid "bdo:custodialHistory::adm:userTooltip"
-msgstr ""
+msgstr "དངོས་པོ་དེའི་བདག་ཉར་ལོ་རྒྱུས་སྐོར་གྱི་ཟིན་བྲིས།"
 
 #. When a person's activity occured. This is a range of dates, indicated with
 #. :notBefore / :notAfter
