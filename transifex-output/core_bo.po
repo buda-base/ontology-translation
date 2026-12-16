@@ -5002,7 +5002,7 @@ msgstr ""
 #. An excerpt from the beginning of the text (skipping the incipit, hommage,
 #. etc.)
 msgid "bdo:excerptBeginning::rdfs:label"
-msgstr ""
+msgstr "ཟུར་འདོན་ (འགོ་མཚམས།)"
 
 #. An excerpt from the beginning of the text (skipping the incipit, hommage,
 #. etc.)
