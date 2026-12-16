@@ -4269,6 +4269,7 @@ msgstr "བརྩམས་ཆོས་ལེགས་བཅོས་དང་འ
 #. indicates a line of text in a corresponding digitized image of a Work
 msgid "bdo:EtextLine::adm:userTooltip"
 msgstr ""
+" བརྩམས་ཆོས་ཤིག་གི་དེ་དང་མཐུན་པའི་གྲངས་འཛིན་པར་རིས་ནང་གི་ཡིག་ཕྲེང་ཞིག་སྟོན།"
 
 #. Death Event for a Person
 msgid "bdo:PersonDeath::adm:userTooltip"
