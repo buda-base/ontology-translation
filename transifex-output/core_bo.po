@@ -4244,7 +4244,7 @@ msgstr ""
 
 #. References an Instance that is a reproduction of this Instance.
 msgid "bdo:instanceHasReproduction::adm:userTooltip"
-msgstr ""
+msgstr "དཔེ་གཞི་འདིའི་བསྐྱར་པར་ཡིན་པའི་དཔེ་གཞི་ཤིག་ལ་ལུང་འདྲེན་བྱེད།"
 
 #. Indicates an older sister of the person
 msgid "bdo:hasOlderSister::adm:userTooltip"
