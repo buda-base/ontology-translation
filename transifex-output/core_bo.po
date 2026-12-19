@@ -874,7 +874,7 @@ msgid "bdo:workDimHeight::rdfs:label"
 msgstr "མཐོ་ཚད།"
 
 msgid "bdr:ObjectTypeTypeSet::rdfs:label"
-msgstr "འཕྲུལ་བྲིས།"
+msgstr "ལྕགས་འབྲུ།"
 
 #. Indicates a brother of the person
 msgid "bdo:hasBrother::rdfs:label"
