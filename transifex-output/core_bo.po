@@ -2801,7 +2801,7 @@ msgstr "མི་སྣ་དེའི་བཟའ་ཟླ།"
 
 #. Refers to a line of an Etext page
 msgid "bdo:pageHasLine::adm:userTooltip"
-msgstr "ཡིག་རྐྱང་ཤོག་ལྷེ་གཅིག་གི་སྒང་གི་ཡིག་ཕྲེང་གཅིག་ལ་ཟེར།"
+msgstr "གློག་རྡུལ་ཡི་གེའི་ངོ་ཤོག་ཅིག་གི་ཡིག་ཕྲེང་ཞིག་ལ་འབྲེལ་སྦྱོར་བྱེད་པ།"
 
 #. identifies the agent participating in an :AgentInRole
 msgid "bdo:agent::adm:userTooltip"
