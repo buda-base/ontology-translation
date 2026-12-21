@@ -938,7 +938,7 @@ msgstr "རྒྱབ་ཤའི་མཚན་བྱང་།"
 
 #. The number of volumes in the item
 msgid "bdo:itemVolumes::rdfs:label"
-msgstr "པོ་ཏིའི་གྲངས།"
+msgstr "པོད་ཀྱི་གྲངས།"
 
 #. Indicates a Person considered to be an Incarnation of this Person
 msgid "bdo:hasIncarnation::rdfs:label"
