@@ -536,7 +536,7 @@ msgstr "བསྐྱར་སྐྲུན།"
 
 #. A preliminary to monastic ordination, when someone takes the five root vows
 msgid "bdo:PersonRabByungOrdination::rdfs:label"
-msgstr "ཡོངས་རྫོགས་དགེ་བསྙེན།"
+msgstr "རབ་ཏུ་བྱུང་བ།"
 
 #. An Instance consisting of some form of searchable text
 #. see also: http://purl.bdrc.io/ontology/core/Etext
