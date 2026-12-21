@@ -1086,7 +1086,7 @@ msgstr "མཚན།"
 
 #. links an etext volume to its various etexts (often 1)
 msgid "bdo:EtextRef::rdfs:label"
-msgstr "ཡིག་རྐྱང་།"
+msgstr "གློག་རྡུལ་ཡི་གེ།"
 
 #. The event of origin of a work
 msgid "bdo:OriginatedEvent::rdfs:label"
