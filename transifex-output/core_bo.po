@@ -3381,7 +3381,7 @@ msgstr "ཤོག་ངོས་མཐའ་མའི་སྟེང་གི་
 
 #. position of the eText in the volume that contains it
 msgid "bdo:eTextVolumeIndex::adm:userTooltip"
-msgstr "གློག་རྡུལ་ཡི་གེ་འདི་ཡོད་སའི་པོད་ནང་གི་གནས་ས།"
+msgstr "ཡིག་རྐྱང་འདི་ཡོད་སའི་པོད་ནང་གི་གནས་ས།"
 
 #. Indicates a parent-in-law of the person
 msgid "bdo:hasParentInLaw::adm:userTooltip"
