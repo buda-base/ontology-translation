@@ -460,7 +460,7 @@ msgstr "མཆན་འགྲེལ་གྱི་རིགས།"
 
 #. A physical instance of an (abstract) Work
 msgid "bdo:PhysicalInstance::rdfs:label"
-msgstr "གཟུགས་ཅན་དཔེ་ཆ།"
+msgstr "དངོས་པོའི་དཔེ་མཚོན།"
 
 #. Indicates a daughter of the person
 msgid "bdo:hasDaughter::rdfs:label"
