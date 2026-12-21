@@ -4520,7 +4520,7 @@ msgstr "མི་སྣ་དེའི་སྤྲུལ་སྐུ།"
 
 #. A unit of searchable etext
 msgid "bdo:EtextChunk::adm:userTooltip"
-msgstr "འཚོལ་ཞིབ་བྱེད་ཐུབ་པའི་གློག་རྡུལ་ཡིག་ཆའི་ཚན་པ་ཞིག།"
+msgstr "འཚོལ་ཞིབ་བྱེད་ཐུབ་པའི་ཡིག་རྐྱང་གི་ཚན་པ་ཞིག།"
 
 #. The line on the page that is referenced
 msgid "bdo:contentLocationLine::rdfs:label"
