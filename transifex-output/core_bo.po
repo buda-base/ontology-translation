@@ -3133,7 +3133,8 @@ msgstr ""
 
 #. Refers to a page of an eText corresponding to a physical/image page asset.
 msgid "bdo:eTextHasPage::adm:userTooltip"
-msgstr "བཤེར་པར་གྱི་ཤོག་ངོས་དང་གཅིག་པ་ཡིན་པའི་ཡིག་རྐྱང་ལ་གོ"
+msgstr ""
+"བཤེར་པར་གྱི་ཤོག་ངོས་དང་མཚུངས་པའི་གློག་རྡུལ་ཡི་གེའི་ཤོག་ངོས་ཞིག་ལ་གཞི་བཅོལ་ཡོད།"
 
 #. Indicates a school, tradition, or sect that the Person is associated with.
 msgid "bdo:personOfSect::adm:userTooltip"
