@@ -1064,7 +1064,7 @@ msgid "bdo:Work::rdfs:label"
 msgstr "བརྩམས་ཆོས།"
 
 msgid "bdr:PrintMethod_Lithography::skos:prefLabel"
-msgstr "པར་རྡོ།"
+msgstr "རྡོ་པར།"
 
 #. identifies the agent participating in an :AgentInRole
 msgid "bdo:agent::rdfs:label"
