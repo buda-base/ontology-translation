@@ -964,7 +964,7 @@ msgstr "བསྙེན་རྫོགས་ཀྱི་མཚན།"
 
 #. Indicates a grandparent of the person
 msgid "bdo:hasGrandParent::rdfs:label"
-msgstr "ཨ་མྱེའམ་རྨོ་བོ། "
+msgstr "སྤོ་བོ་དང་རྨོ་བོ།"
 
 #. the title as given, inline, at the beginning of the text
 msgid "bdo:WorkIncipitTitle::rdfs:label"
