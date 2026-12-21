@@ -1949,7 +1949,7 @@ msgid "bdr:TraditionChod::skos:prefLabel"
 msgstr "གཅོད།"
 
 msgid "bdr:TraditionMadrukKagyu::skos:prefLabel"
-msgstr "སྨད་དྲུག་བཀའ་བརྒྱུད།"
+msgstr "སྨད་འབྲུག་བཀའ་བརྒྱུད།"
 
 msgid "bdr:TraditionNedoKagyu::skos:prefLabel"
 msgstr "གནས་མདོ་བཀའ་བརྒྱུད།"
