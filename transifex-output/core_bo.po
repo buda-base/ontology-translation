@@ -989,7 +989,7 @@ msgstr "པར་སྐྲུན་གསལ་བཤད།"
 
 #. This Person is a general incarnation of the target Person
 msgid "bdo:incarnationGeneral::rdfs:label"
-msgstr "སྤྲུལ་གཞི།"
+msgstr "སྤྲུལ་པ།"
 
 #. width of the physical item, of this :Work, that is held or scanned in cm
 msgid "bdo:workDimWidth::rdfs:label"
