@@ -1538,7 +1538,7 @@ msgstr "སྐད་བསྒྱུར།"
 #. a person who requests the author (resp. scribe) to compose the work (resp.
 #. instance)
 msgid "bdr:R0ER0028::skos:prefLabel"
-msgstr "རྩོམ་པར་བསྐུལ་བ་པོ།"
+msgstr "རྩོམ་པར་བསྐུལ་པ་པོ།"
 
 #. An individual that author one or more parts of a Work. Used in situations
 #. where the Work has a few contributors that are singled out as properties of
