@@ -1463,7 +1463,7 @@ msgstr "ལོ་དུས།"
 #. An etext without any associated pagination information corresponding to
 #. digitized images of a Work
 msgid "bdo:EtextNonPaginated::rdfs:label"
-msgstr "ཤོག་གྲངས་མ་བཀོད་པའི་འཕྲུལ་ཡིག"
+msgstr "ཤོག་གྲངས་མ་བཀོད་པའི་གློག་རྡུལ་ཡི་གེ།"
 
 #. An organization is a collection of agents organized as a single entity such
 #. as a monastery, governing body, and so on
