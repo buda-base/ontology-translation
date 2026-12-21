@@ -2987,7 +2987,7 @@ msgstr "མི་སྣ་དེ་དང་ཁྲག་རྒྱུན་གྱ
 
 #. Title for the etext.
 msgid "bdo:eTextTitle::adm:userTooltip"
-msgstr "ཡིག་རྐྱང་གི་མཚན་བྱང་།"
+msgstr "གློག་རྡུལ་ཡི་གེའི་མཚན་བྱང་།"
 
 #. A comma separated list of numbers and ranges of missing volumes
 msgid "bdo:itemMissingVolumes::adm:userTooltip"
