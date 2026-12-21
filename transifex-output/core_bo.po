@@ -1398,7 +1398,7 @@ msgstr "གཟའ་ཟླའི་མིང་སྲིང་།"
 
 #. "first fruit" printing from a set of xylographs. par phud
 msgid "bdr:ObjectTypeParPhud::rdfs:label"
-msgstr "སྤར་ཐེངས་དང་པོ།"
+msgstr "པར་ཐེངས་དང་པོ།"
 
 #. An member of a monastic organization
 msgid "bdo:CorporationMemberMonastic::rdfs:label"
