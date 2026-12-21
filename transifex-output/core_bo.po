@@ -272,7 +272,7 @@ msgstr "ཏོ་ཧོ་ཀུ་སློབ་ཆེན་གྱི་དཀ
 #. This is a reference to what is being transmitted in the Lineage.
 #. see also: http://purl.bdrc.io/ontology/core/Lineage
 msgid "bdo:lineageObject::rdfs:label"
-msgstr "ཐུན་མིན་ཆོས་ཀྱི་བརྒྱུད་པ།"
+msgstr "བརྒྱུད་པ་སྤྲོད་པ།"
 
 #. Indicates a wife of the person
 msgid "bdo:hasWife::rdfs:label"
