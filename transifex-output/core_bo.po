@@ -415,7 +415,7 @@ msgstr "གསལ་ཁ་མེད་པ།"
 #. refers to an :EtextRef that identifies an :Etext and the position of that
 #. :Etext in a containing :VolumeEtextAsset
 msgid "bdo:volumeHasEtext::rdfs:label"
-msgstr "ཡིག་རྐྱང་།"
+msgstr "གློག་རྡུལ་ཡི་གེ།"
 
 #. event type describing when a place was founded
 msgid "bdo:PlaceFounded::rdfs:label"
