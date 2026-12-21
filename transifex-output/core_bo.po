@@ -456,7 +456,7 @@ msgstr "མིང་བྱང་གི་འབྲེལ་བ།"
 
 #. A string indicating a kind of Note. Used only w FEMC taxonomy notes
 msgid "bdo:noteType::rdfs:label"
-msgstr "ཡོད་སའི་མཚམས།"
+msgstr "མཆན་འགྲེལ་གྱི་རིགས།"
 
 #. A physical instance of an (abstract) Work
 msgid "bdo:PhysicalInstance::rdfs:label"
