@@ -522,7 +522,7 @@ msgstr "པར་གནས།"
 
 #. A volume is a self-contained set of pages/folia.
 msgid "bdo:Volume::rdfs:label"
-msgstr "པོ་ཏི།"
+msgstr "པོད།"
 
 #. Identifies where the holding is shelved. The shelf code is based on a
 #. library specific taxonomy
