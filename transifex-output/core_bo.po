@@ -1290,7 +1290,7 @@ msgstr "པོ་ཏིའི་ཆེ་ཆུང་།"
 
 #. A searchable etext volume versus a physical or digitized pzges images.
 msgid "bdo:VolumeEtextAsset::rdfs:label"
-msgstr "ཡིག་རྐྱང་གི་པོ་ཏི།"
+msgstr "གློག་རྡུལ་ཡི་གེའི་པོད།"
 
 #. Subjects and genres of works, just as in a traditional library catalog
 msgid "bdo:Topic::rdfs:label"
