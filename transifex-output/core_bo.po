@@ -3577,7 +3577,7 @@ msgstr ":lineageRef ཡིས་ད་ལྟའི་བརྒྱུད་པ་
 msgid "bdo:eTextInItem::adm:userTooltip"
 msgstr ""
 ":ItemEtext "
-"ལ་ལུང་འདྲེན་དེས་གློག་རྡུལ་ཡིག་ཆ་འདི་གང་དུ་ཚུད་པའི་པོད་དེ་གང་གི་ནང་དུ་ཡོད་པའི་ཆོས་ཚན་སྟོན།"
+"ལ་ལུང་འདྲེན་དེས་ཡིག་རྐྱང་འདི་གང་དུ་ཚུད་པའི་པོད་དེ་གང་གི་ནང་དུ་ཡོད་པའི་ཆོས་ཚན་སྟོན།"
 
 #. This Person is a Body incarnation of the target Person
 msgid "bdo:incarnationBody::adm:userTooltip"
