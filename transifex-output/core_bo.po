@@ -3531,8 +3531,8 @@ msgstr ""
 #. physical volume.
 msgid "bdo:instanceHasVolume::adm:userTooltip"
 msgstr ""
-"བཤེར་འབེབས་བྱས་པའམ་གློག་རྡུལ་ཡིག་ཆ་ལྟ་བུའི་གྲངས་འཛིན་རྒྱུ་ཆའམ། "
-"ཡང་ན་དངོས་ཡོད་དཔེ་དེབ་ཀྱི་པོད་ཀྱི་འགྲེལ་བཤད་ལ་གོ།"
+"གློག་རྡུལ་ཡི་གེའམ་བཤེར་འབེབས་སམ་གྲངས་འཛིན་ཡིག་རིགས་དང་། "
+"ཡང་ན་དངོས་ཡོད་པོད་ཀྱི་འགྲེལ་བཤད་ལ་ཟེར།"
 
 #. Roles include offices held as well as other positions.
 msgid "bdo:Role::adm:userTooltip"
