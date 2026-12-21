@@ -930,7 +930,7 @@ msgid "bdo:GeneralNote::rdfs:label"
 msgstr "ཟིན་བྲིས།"
 
 msgid "bdr:ObjectTypeComputerInput::rdfs:label"
-msgstr "ཡི་གེ་གཏག་མ།"
+msgstr "གློག་ཀླད་ནང་འཇུག"
 
 #. Title printed on the cover of a Work or text as issued
 msgid "bdo:WorkCoverTitle::rdfs:label"
