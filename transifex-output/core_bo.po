@@ -1319,7 +1319,7 @@ msgstr "བརྩམས་ཆོས་དང་འབྲེལ་བའི་ག
 
 #. position of the eText in the volume that contains it
 msgid "bdo:eTextVolumeIndex::rdfs:label"
-msgstr "པོད་དེའི་ནང་ཡིག་རྐྱང་ཡོད་ས།"
+msgstr "གློག་རྡུལ་ཡི་གེའི་པོད་ཀྱི་ཟུར་ཐོ།"
 
 #. The subject instance is a reproduction of the referenced instance such as a
 #. photocopy or an offset print of an original or photocopy and so on.
