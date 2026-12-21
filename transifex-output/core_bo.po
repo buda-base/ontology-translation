@@ -4683,7 +4683,7 @@ msgstr "ཡི་གེ།"
 #. improperly into a different one. A fragment is specified as a part of a
 #. containing instance via a :ContentLocation as with any similar :partOf
 msgid "bdr:PartTypeFragment::skos:prefLabel"
-msgstr "ཐོར་བུ།"
+msgstr "དུམ་བུ།"
 
 msgid "bdr:PartTypeChapter::skos:prefLabel"
 msgstr "ལེའུ།"
