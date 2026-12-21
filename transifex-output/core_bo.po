@@ -1666,7 +1666,7 @@ msgstr "ཡོན་བདག"
 #. "translated" by a person other than the forger (i.e. with a false
 #. ascription attached).
 msgid "bdr:R0ER0027::skos:prefLabel"
-msgstr "བརྩམས་ཆོས་རྫུུན་མ་བཟོ་མཁན།"
+msgstr "བརྩམས་ཆོས་རྫུན་མ་བཟོ་མཁན།"
 
 msgid "bdr:PrintMethod_Manuscript::skos:prefLabel"
 msgstr "བྲིས་མ།"
