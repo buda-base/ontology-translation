@@ -1420,7 +1420,7 @@ msgstr "ཚ་བོ།"
 #. A lineage holder is a Person that is considered to be an authoritative
 #. conveyer of a transmission lineage
 msgid "bdo:LineageHolder::rdfs:label"
-msgstr "རྒྱུད་འཛིན་པ།"
+msgstr "བརྒྱུད་འཛིན་པ།"
 
 #. The Event of a Person establishing residence in a Place such as a
 #. Monastery, Cave, and so on
