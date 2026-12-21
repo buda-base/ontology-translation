@@ -972,7 +972,7 @@ msgstr "གཞུང་ཚིག་བཀོལ་པའི་མཚན་བྱ
 
 #. A unit of searchable etext
 msgid "bdo:EtextChunk::rdfs:label"
-msgstr "གློག་རྡུལ་ཡི་གེའི་དུམ་ཚན།"
+msgstr "ཡིག་རྐྱང་གི་དུམ་ཚན།"
 
 #. The ending page in the volume of the Work indicated by the other statements
 #. for this :WorkLocation
