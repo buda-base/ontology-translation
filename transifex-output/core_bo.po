@@ -703,7 +703,7 @@ msgstr "སྤོ་པོ།"
 
 #. Indicates a maternal aunt of the person
 msgid "bdo:hasMaternalAunt::rdfs:label"
-msgstr "ཨ་སྲུ།"
+msgstr "སྲུ་མོ།"
 
 #. May be used to indicate the number of introductory pages in a volume
 msgid "bdo:volumePagesIntro::rdfs:label"
