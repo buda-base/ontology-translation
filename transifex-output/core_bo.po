@@ -3159,7 +3159,7 @@ msgstr ""
 #. images of a Work
 msgid "bdo:EtextPaginated::adm:userTooltip"
 msgstr ""
-"བརྩམས་ཆོས་ཞིག་གི་བཤེར་པར་ཀྱི་ཤོག་གྲངས་འགོད་སྟངས་ཀྱི་གནས་ཚུལ་འདྲ་མཚུངས་ཡིན་པའི་ཡིག་རྐྱང་།"
+"བརྩམས་ཆོས་ཞིག་གི་བཤེར་པར་ཀྱི་ཤོག་གྲངས་འགོད་སྟངས་ཀྱི་གནས་ཚུལ་འདྲ་མཚུངས་ཡིན་པའི་གློག་རྡུལ་ཡི་གེ།"
 
 #. The referenced Work is identified as a translation of this Work.
 msgid "bdo:workHasTranslation::adm:userTooltip"
