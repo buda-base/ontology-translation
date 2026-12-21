@@ -104,7 +104,7 @@ msgstr "སྲིང་མོ་ཆེ་བ།"
 #. Indicates a Role that is occupied by a Person associated with the
 #. PersonEvent.
 msgid "bdo:personEventRole::rdfs:label"
-msgstr "སྐབས་འཕྲལ་ལས་འགན།"
+msgstr "འབྲེལ་ཡོད་ཀྱི་ལས་འགན།"
 
 #. Identifies a Place that this Place contains.
 msgid "bdo:placeContains::rdfs:label"
