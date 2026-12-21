@@ -541,7 +541,7 @@ msgstr "ཡོངས་རྫོགས་དགེ་བསྙེན།"
 #. An Instance consisting of some form of searchable text
 #. see also: http://purl.bdrc.io/ontology/core/Etext
 msgid "bdo:EtextInstance::rdfs:label"
-msgstr "ཡིག་རྐྱང་།"
+msgstr "གློག་རྡུལ་ཡི་གེའི་དཔེ་གཞི།"
 
 #. Indicates that the event is known to have not occurred prior to the
 #. year/date given, unless otherwise specified the year/date is reckoned in
