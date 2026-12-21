@@ -4446,7 +4446,7 @@ msgstr "གཏེར་བཏོན་མཁན་ལ་གནང་བའི་
 #. digitized images of a Work
 msgid "bdo:EtextNonPaginated::adm:userTooltip"
 msgstr ""
-"གློག་རྡུལ་ཡིག་ཆ་འདི་ལ་དཔེ་ཆའི་པར་རིས་དང་འབྲེལ་བའི་ཤོག་གྲངས་ཀྱི་ཆ་འཕྲིན་གང་ཡང་མེད།"
+"ཡིག་རྐྱང་འདི་ལ་དཔེ་ཆའི་པར་རིས་དང་འབྲེལ་བའི་ཤོག་གྲངས་ཀྱི་ཆ་འཕྲིན་གང་ཡང་མེད།"
 
 #. An event describing the second translation of a work
 msgid "bdo:SecondTranslatedEvent::adm:userTooltip"
