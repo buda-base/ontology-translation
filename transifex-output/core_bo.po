@@ -310,7 +310,7 @@ msgstr "ཕོ་མོ།"
 #. Topic.
 #. see also: http://purl.bdrc.io/ontology/core/LineageHolder
 msgid "bdo:lineageWho::rdfs:label"
-msgstr "ཆོས་བརྒྱུད།"
+msgstr "ཆོས་བརྒྱུད་འཛིན་མཁན།"
 
 #. A description of the physical appearance of a Volume of the Item.
 msgid "bdo:volumePhysicalDescription::rdfs:label"
