@@ -950,7 +950,7 @@ msgstr "ཨ་ནེ།"
 
 #. Refers to an :Etext that is contained in a particular :VolumeEtextAsset
 msgid "bdo:eTextResource::rdfs:label"
-msgstr "གློག་རྡུལ་ཡི་གེའི་འབྱུང་ཁུངས།"
+msgstr "ཡིག་རྐྱང་གི་འབྱུང་ཁུངས།"
 
 #. In some cases volumes of a :Work are given names. For example, in Tibetan a
 #. three volume work might have volumes named O, a, huM or a 10 volume work
