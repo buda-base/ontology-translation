@@ -403,7 +403,7 @@ msgstr "པར་དུས།"
 #. indicates that this label is an interpretation of the object label, e.g.,
 #. this sa-iast label is an interpretation of a phonetic label
 msgid "bdo:interpretationOf::rdfs:label"
-msgstr "སྒྲ་གདངས་ཡི་གེར་ཕབས་པའི་དོན་དག་ངེས་པར་བྱེད་པ།"
+msgstr "གོ་བ་ལེན་སྟངས།"
 
 msgid "rdfs:label::rdfs:label"
 msgstr "མིང་བྱང་།"
