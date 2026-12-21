@@ -377,7 +377,7 @@ msgstr "སུ་དང་སུ།"
 #. that this Etext is contained in
 #. see also: http://purl.bdrc.io/ontology/core/Etext
 msgid "bdo:eTextInItem::rdfs:label"
-msgstr "གནས་གཞི།"
+msgstr "ཆོས་ཚན་ནང་།"
 
 #. Shey Palace manuscript reference number
 #. see also: https://www.istb.univie.ac.at/kanjur/xml4/sub/sigla.php
