@@ -798,7 +798,7 @@ msgstr "གཉེན་ཉེའི་འབྲེལ་བ་བརྒྱུད
 #. An etext with associated pagination information corresponding to digitized
 #. images of a Work
 msgid "bdo:EtextPaginated::rdfs:label"
-msgstr "ཡིག་རྐྱང་མ་དཔེའི་ཤོག་གྲངས་ཅན།"
+msgstr "གློག་རྡུལ་ཡིག་ཆ་་ཤོག་གྲངས་ཅན།"
 
 #. An event of work translation.
 msgid "bdo:TranslatedEvent::rdfs:label"
