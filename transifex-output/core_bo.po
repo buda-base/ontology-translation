@@ -1873,7 +1873,7 @@ msgstr "ལེའུ།"
 #. fragment is specified as a part of a containing :Work via a :WorkLocation
 #. as with any similar :workPartOf
 msgid "bdr:WorkFragment::skos:prefLabel"
-msgstr "ཐོར་བུ།"
+msgstr "དུམ་བུ།"
 
 msgid "bdr:WorkVolume::skos:prefLabel"
 msgstr "པོད།"
