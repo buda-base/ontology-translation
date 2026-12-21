@@ -1352,7 +1352,7 @@ msgid "bdo:eTextIsVolume::rdfs:label"
 msgstr "པོད་གྲངས་གང་ཡིན་པ།"
 
 msgid "bdo:Etext::rdfs:label"
-msgstr "གློག་རྡུལ་ཡི་གེ།"
+msgstr "ཡིག་རྐྱང་།"
 
 #. Title given in the colophon of a Work or text
 msgid "bdo:WorkColophonTitle::rdfs:label"
