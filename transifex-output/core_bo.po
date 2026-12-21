@@ -1269,7 +1269,7 @@ msgstr "ཤོག་ངོས།"
 
 #. This Person is the next incarnation of the target Person
 msgid "bdo:incarnationYangtse::rdfs:label"
-msgstr "སྤྲུལ་གཞི།"
+msgstr "སྤྲུལ་པ།"
 
 #. The opening words of the Work
 msgid "bdo:workIncipit::rdfs:label"
