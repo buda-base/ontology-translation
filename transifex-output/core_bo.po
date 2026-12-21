@@ -3978,7 +3978,7 @@ msgstr ""
 
 #. The Etext is the entire volume
 msgid "bdo:eTextIsVolume::adm:userTooltip"
-msgstr "པོད་ཆ་ཚང་གློག་རྡུལ་ཡི་གེ་ཡིན།"
+msgstr "པོད་ཆ་ཚང་ཡིག་རྐྱང་ཡིན།"
 
 #. An otherwise unspecified type of Person Event
 msgid "bdo:PersonEventNotSpecified::adm:userTooltip"
