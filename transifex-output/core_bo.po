@@ -3175,7 +3175,7 @@ msgstr ""
 
 #. Indicates the volume in which the etext is found.
 msgid "bdo:eTextInVolume::adm:userTooltip"
-msgstr "གློག་རྡུལ་ཡི་གེ་འདི་པོད་གང་དུ་ཡོད་པ་སྟོན།"
+msgstr "ཡིག་རྐྱང་འདི་པོད་གང་དུ་ཡོད་པ་སྟོན།"
 
 #. The event of completing a work
 msgid "bdo:CompletedEvent::adm:userTooltip"
