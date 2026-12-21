@@ -4021,7 +4021,7 @@ msgstr ""
 #. :Etext in a containing :VolumeEtextAsset
 msgid "bdo:volumeHasEtext::adm:userTooltip"
 msgstr ""
-":Etext ཞིག་དང་དེ་འདུས་པའི་ :VolumeEtextAsset ནང་གི་ :Etext "
+":Etext ཞིག་དང་དེ་ཚུད་པའི་ :VolumeEtextAsset ནང་གི་ :Etext "
 "དེའི་གནས་ས་ངོས་འཛིན་བྱེད་པའི་ :EtextRef ཞིག་ལ་ཟེར།"
 
 #. An event of work translation.
