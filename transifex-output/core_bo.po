@@ -1940,7 +1940,7 @@ msgstr "དུས་འཁོར།"
 
 #. A Chinese Buddhist school or tradition, e.g., Tintai
 msgid "bdo:ChineseTradition::rdfs:label"
-msgstr "རྒྱ་བརྒྱུད།"
+msgstr "རྒྱའི་སྲོལ་རྒྱུན།"
 
 msgid "bdr:TraditionKarmaKagyu::skos:prefLabel"
 msgstr "ཀམ་ཚང་བཀའ་བརྒྱུད།"
